@@ -335,6 +335,17 @@ export default defineComponent({
           </div>
 
           <div class="flex justify-end mt-4">
+            <NCheckbox
+              class="mr-3"
+              checked={store.config?.openDevtools}
+              onUpdate:checked={(value) => {
+                if (store.config) {
+                  store.config.openDevtools = value
+                  message.warning('调试面板开关在重启后生效')
+                }
+              }}>
+              启动时打开调试面板（devtools，重启生效）
+            </NCheckbox>
             <NButton size="small" onClick={showConfigPathInFileManager}>
               打开配置目录
             </NButton>

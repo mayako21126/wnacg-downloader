@@ -59,6 +59,150 @@ async getComic(id: number) : Promise<Result<Comic, CommandError>> {
     else return { status: "error", error: e  as any };
 }
 },
+async getCollection(id: number) : Promise<Result<Collection | null, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("get_collection", { id }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async resolveComicIds(id: number) : Promise<Result<number[], CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("resolve_comic_ids", { id }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async getAuthorMap() : Promise<Result<AuthorMap, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("get_author_map") };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async scanAuthorMap(sourceDir: string) : Promise<Result<AuthorMap, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("scan_author_map", { sourceDir }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async resolveAuthorAmbiguity(base: string, canonical: string) : Promise<Result<AuthorMap, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("resolve_author_ambiguity", { base, canonical }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewMergeLibrary(dir: string) : Promise<Result<LibraryMergePreview, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_merge_library", { dir }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewOrganize() : Promise<Result<OrganizePreview, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_organize") };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async executeOrganize(items: OrganizeItem[]) : Promise<Result<OrganizeResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("execute_organize", { items }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async executeMergeLibrary(dir: string, groups: MergeGroup[]) : Promise<Result<MergeExecuteResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("execute_merge_library", { dir, groups }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewDbSync(dbPath: string) : Promise<Result<DbSyncPreview, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_db_sync", { dbPath }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async applyDbSync(dbPath: string, changes: DbSyncChange[]) : Promise<Result<DbSyncResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("apply_db_sync", { dbPath, changes }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async backupDb(dbPath: string) : Promise<Result<string, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("backup_db", { dbPath }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewLibraryMove() : Promise<Result<LibraryMovePreview, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_library_move") };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async executeLibraryMove(decisions: ComicMoveDecision[], dbPath: string, coverDir: string, metadataDbPath: string) : Promise<Result<LibraryMoveResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("execute_library_move", { decisions, dbPath, coverDir, metadataDbPath }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewMetadataTagFix(dbPath: string, metadataDbPath: string) : Promise<Result<MetadataTagFix[], CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_metadata_tag_fix", { dbPath, metadataDbPath }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async applyMetadataTagFix(metadataDbPath: string, fixes: MetadataTagFix[]) : Promise<Result<MetadataTagFixResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("apply_metadata_tag_fix", { metadataDbPath, fixes }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async previewLibraryTags(dbPath: string) : Promise<Result<LibraryTagFixPreview, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("preview_library_tags", { dbPath }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async applyLibraryTags(dbPath: string, metadataDbPath: string, fixes: LibraryTagFix[]) : Promise<Result<LibraryTagFixResult, CommandError>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("apply_library_tags", { dbPath, metadataDbPath, fixes }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
 async getShelf(shelfId: number, pageNum: number) : Promise<Result<GetShelfResult, CommandError>> {
     try {
     return { status: "ok", data: await TAURI_INVOKE("get_shelf", { shelfId, pageNum }) };
@@ -180,6 +324,26 @@ logEvent: "log-event"
 /** user-defined types **/
 
 export type ApiDomainMode = "Default" | "Custom"
+export type AuthorAmbiguity = { base: string; aliases: string[]; options: AuthorOption[]; resolved: string }
+export type AuthorOption = { label: string; value: string }
+export type MergeSourceDir = { name: string; itemCount: number }
+export type MergeGroup = { canonical: string; targetDir: string; sources: MergeSourceDir[]; targetExists: boolean }
+export type LibraryMergePreview = { dir: string; authorDirCount: number; groups: MergeGroup[]; unchanged: number }
+export type ConflictPolicy = "skip" | "overwrite"
+export type ComicMovePlan = { author: string; name: string; srcPath: string; dstPath: string; conflict: boolean; hasMetadata: boolean; title: string; tags: string[]; imageCount: number }
+export type LibraryMovePreview = { downloadDir: string; libraryDir: string; coverDir: string; plans: ComicMovePlan[]; conflictCount: number; authorCount: number }
+export type ComicMoveDecision = { srcPath: string; selected: boolean; policy: ConflictPolicy }
+export type LibraryMoveResult = { moved: number; skipped: number; dbInserted: number; dbExisted: number; metadataUpdated: number; backupPath: string; metadataBackupPath: string; failed: string[] }
+export type MetadataTagFix = { hash: string; title: string; tagsJson: string }
+export type MetadataTagFixResult = { updated: number; backupPath: string; failed: string[] }
+export type TagSource = "ehemFile" | "metadataFile"
+export type LibraryTagFix = { id: string; title: string; filepath: string; hash: string; source: TagSource; tagsJson: string; tagCount: number }
+export type LibraryTagFixPreview = { emptyTotal: number; missingDir: number; noSource: number; fixes: LibraryTagFix[] }
+export type LibraryTagFixResult = { dbUpdated: number; metadataUpdated: number; backupPath: string; metadataBackupPath: string; failed: string[] }
+export type AuthorMap = { sourceDir: string; mappings: AuthorMapping[]; ambiguities: AuthorAmbiguity[] }
+export type AuthorMapping = { alias: string; canonical: string }
+export type Collection = { id: number; title: string; cover: string; category: string; chapters: CollectionChapter[] }
+export type CollectionChapter = { id: number; title: string }
 export type Comic = { 
 /**
  * 漫画id
@@ -269,7 +433,11 @@ shelf: Shelf;
  */
 isDownloaded: boolean }
 export type CommandError = { err_title: string; err_message: string }
-export type Config = { cookie: string; downloadDir: string; exportDir: string; enableFileLogger: boolean; downloadFormat: DownloadFormat; proxyMode: ProxyMode; proxyHost: string; proxyPort: number; comicConcurrency: number; comicDownloadIntervalSec: number; imgConcurrency: number; imgDownloadIntervalSec: number; downloadShelfIntervalMs: number; batchDownloadIntervalMs: number; useOriginalFilename: boolean; apiDomainMode: ApiDomainMode; customApiDomain: string }
+export type Config = { cookie: string; downloadDir: string; exportDir: string; enableFileLogger: boolean; downloadFormat: DownloadFormat; proxyMode: ProxyMode; proxyHost: string; proxyPort: number; comicConcurrency: number; comicDownloadIntervalSec: number; imgConcurrency: number; imgDownloadIntervalSec: number; downloadShelfIntervalMs: number; batchDownloadIntervalMs: number; useOriginalFilename: boolean; apiDomainMode: ApiDomainMode; customApiDomain: string; organizeRefDir: string; organizeMergeDir: string; organizeDbPath: string; organizeLibraryDir: string; organizeCoverDir: string; organizeMetadataDbPath: string; openDevtools: boolean }
+export type DbSyncChange = { id: string; oldPath: string; newPath: string }
+export type DbSyncPreview = { dbPath: string; total: number; unchanged: number; unmatched: number; changes: DbSyncChange[] }
+export type DbSyncResult = { updated: number; backupPath: string }
+export type MergeExecuteResult = { mergedDirs: number; movedItems: number; overwrittenItems: number; failed: string[] }
 export type DownloadFormat = "Jpeg" | "Png" | "Webp" | "Original"
 export type DownloadShelfEvent = { event: "GettingShelfComics" } | { event: "CreatingDownloadTask"; data: { current: number; total: number } } | { event: "End" }
 export type DownloadSleepingEvent = { comicId: number; remainingSec: number }
@@ -279,6 +447,9 @@ export type DownloadTaskState = "Pending" | "Downloading" | "Paused" | "Cancelle
 export type ExportCbzEvent = { event: "Start"; data: { uuid: string; title: string } } | { event: "End"; data: { uuid: string } }
 export type ExportPdfEvent = { event: "Start"; data: { uuid: string; title: string } } | { event: "End"; data: { uuid: string } }
 export type GetShelfResult = { comics: ComicInShelf[]; currentPage: number; totalPage: number; shelf: Shelf; shelves: Shelf[] }
+export type OrganizeItem = { source: string; name: string; author: string; canonicalAuthor: string; targetDir: string; likelyCos: boolean }
+export type OrganizePreview = { items: OrganizeItem[]; ambiguities: AuthorAmbiguity[]; skipped: string[] }
+export type OrganizeResult = { moved: number; skipped: number; failed: string[] }
 export type ImgInImgList = { 
 /**
  * 图片标题([01]、[001]，根据漫画总页数确定)

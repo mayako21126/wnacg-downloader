@@ -2,8 +2,9 @@ import { computed, defineComponent, onMounted, PropType } from 'vue'
 import { useStore } from '../store.ts'
 import { commands, Shelf } from '../bindings.ts'
 import { path } from '@tauri-apps/api'
-import { NButton, NCard } from 'naive-ui'
+import { NButton, NCard, useMessage } from 'naive-ui'
 import DownloadButton from './DownloadButton.tsx'
+import { openComicDetail } from '../collection.ts'
 import styles from './ComicCard.module.css'
 import IconButton from './IconButton.tsx'
 import { PhFolderOpen } from '@phosphor-icons/vue'
@@ -50,6 +51,7 @@ export default defineComponent({
   },
   setup(props) {
     const store = useStore()
+    const message = useMessage()
 
     const cover = computed<string | undefined>(() => store.covers.get(props.comicId))
 
@@ -61,16 +63,9 @@ export default defineComponent({
       await store.loadCover(props.comicId, props.comicCover)
     })
 
-    // 获取漫画信息，将漫画信息存入pickedComic，并切换到漫画详情
+    // 点击封面/标题一律打开详情（合集显示章节列表），下载只由下载按钮触发
     async function pickComic() {
-      const result = await commands.getComic(props.comicId)
-      if (result.status === 'error') {
-        console.error(result.error)
-        return
-      }
-
-      store.pickedComic = result.data
-      store.currentTabName = 'comic'
+      await openComicDetail(props.comicId, store, (text) => message.error(text))
     }
 
     async function showComicDirInFileManager() {

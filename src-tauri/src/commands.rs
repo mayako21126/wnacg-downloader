@@ -13,7 +13,7 @@ use crate::{
     export,
     extensions::{AnyhowErrorToStringChain, AppHandleExt},
     logger,
-    types::{Comic, GetShelfResult, SearchResult, UserProfile},
+    types::{Collection, Comic, GetShelfResult, SearchResult, UserProfile},
 };
 
 #[tauri::command]
@@ -147,6 +147,39 @@ pub async fn get_comic(app: AppHandle, id: i64) -> CommandResult<Comic> {
         .map_err(|err| CommandError::from("获取漫画失败", err))?;
     tracing::debug!("获取漫画成功");
     Ok(comic)
+}
+
+/// 获取合集详情，普通漫画返回 null。
+/// 「打开详情」入口统一先调它，避免把合集页当成单本漫画去解析而报错。
+#[tauri::command(async)]
+#[specta::specta]
+pub async fn get_collection(app: AppHandle, id: i64) -> CommandResult<Option<Collection>> {
+    let wnacg_client = app.get_wnacg_client();
+
+    let collection = wnacg_client
+        .get_collection(id)
+        .await
+        .map_err(|err| CommandError::from("获取合集详情失败", err))?;
+    Ok(collection)
+}
+
+/// 把输入的id解析成真正要下载的漫画id列表。
+/// 合集页会展开成列表里所有子漫画的aid，普通漫画则返回自身。
+#[tauri::command(async)]
+#[specta::specta]
+pub async fn resolve_comic_ids(app: AppHandle, id: i64) -> CommandResult<Vec<i64>> {
+    let wnacg_client = app.get_wnacg_client();
+
+    let mut ids = wnacg_client
+        .get_collection_comic_ids(id)
+        .await
+        .map_err(|err| CommandError::from("解析合集失败", err))?;
+    if ids.is_empty() {
+        ids.push(id);
+    } else {
+        tracing::debug!("检测到合集`{id}`，包含{}本漫画", ids.len());
+    }
+    Ok(ids)
 }
 
 #[tauri::command(async)]

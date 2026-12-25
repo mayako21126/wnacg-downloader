@@ -16,13 +16,14 @@ import {
 } from 'naive-ui'
 import LoginDialog from './dialogs/LoginDialog.tsx'
 import AboutDialog from './dialogs/AboutDialog.tsx'
+import OrganizeDialog from './dialogs/OrganizeDialog.tsx'
 import ProgressPane from './panes/ProgressPane/ProgressPane.tsx'
 import SearchPane from './panes/SearchPane.tsx'
 import ComicPane from './panes/ComicPane.tsx'
 import ShelfPane from './panes/ShelfPane.tsx'
 import DownloadedPane from './panes/DownloadedPane/DownloadedPane.tsx'
 import { CurrentTabName } from './types.ts'
-import { PhClockCounterClockwise, PhGearSix, PhInfo, PhUser } from '@phosphor-icons/vue'
+import { PhArrowsClockwise, PhClockCounterClockwise, PhGearSix, PhInfo, PhUser } from '@phosphor-icons/vue'
 import SettingsDialog from './dialogs/SettingsDialog.tsx'
 
 export default defineComponent({
@@ -37,6 +38,7 @@ export default defineComponent({
     const loginDialogShowing = ref<boolean>(false)
     const settingsDialogShowing = ref<boolean>(false)
     const aboutDialogShowing = ref<boolean>(false)
+    const organizeDialogShowing = ref<boolean>(false)
 
     const searchPane = ref<InstanceType<typeof SearchPane>>()
 
@@ -175,7 +177,17 @@ export default defineComponent({
             <div class="w-1/2 overflow-auto flex flex-col">
               <div class="flex min-h-8.5 gap-col-1 mx-2 items-center border-solid border-0 border-b box-border border-[rgb(239,239,245)]">
                 <div class="text-xl font-bold box-border">下载列表</div>
-                <NButton class="ml-auto" size="small" onClick={() => (logDialogShowing.value = true)}>
+                <NButton class="ml-auto" size="small" onClick={() => (organizeDialogShowing.value = true)}>
+                  {{
+                    icon: () => (
+                      <NIcon size={20}>
+                        <PhArrowsClockwise />
+                      </NIcon>
+                    ),
+                    default: () => <div>整理</div>,
+                  }}
+                </NButton>
+                <NButton size="small" onClick={() => (logDialogShowing.value = true)}>
                   {{
                     icon: () => (
                       <NIcon size={20}>
@@ -223,6 +235,10 @@ export default defineComponent({
             <AboutDialog
               showing={aboutDialogShowing.value}
               onUpdate:showing={(showing) => (aboutDialogShowing.value = showing)}
+            />
+            <OrganizeDialog
+              showing={organizeDialogShowing.value}
+              onUpdate:showing={(showing) => (organizeDialogShowing.value = showing)}
             />
           </div>
         </div>

@@ -29,9 +29,11 @@ export default defineComponent({
 
       const intervalMs = store.config.batchDownloadIntervalMs
 
-      const lines = inputString.value?.split('\n')
-      const comicIds = new Set(lines?.map(extractComicId).filter((comicId) => comicId !== undefined))
-      if (comicIds.size === 0) {
+      const lines = inputString.value?.split('\n') ?? []
+      const inputIds = new Set(
+        lines.map(extractComicId).filter((id): id is number => id !== undefined),
+      )
+      if (inputIds.size === 0) {
         message.error('没有解析出任何漫画ID，请检查格式是否正确')
         return
       }
@@ -42,6 +44,32 @@ export default defineComponent({
       )
 
       emit('update:showing', false)
+
+      // 合集链接会展开成列表里的所有真实aid，普通ID保持不变
+      const resolving = ref<number>(0)
+      const resolveMessage = message.loading(
+        () => `正在解析合集(${resolving.value}/${inputIds.size})`,
+        { duration: 0 },
+      )
+      const comicIds = new Set<number>()
+      for (const inputId of inputIds) {
+        // 沿用批量间隔，避免解析合集时请求过快被限流
+        if (resolving.value > 0) {
+          await new Promise((resolve) => setTimeout(resolve, intervalMs))
+        }
+        resolving.value++
+        const result = await commands.resolveComicIds(inputId)
+        if (result.status === 'error') {
+          console.error(result.error)
+          // 解析失败时按普通漫画处理，避免整行被跳过
+          comicIds.add(inputId)
+          continue
+        }
+        for (const comicId of result.data) {
+          comicIds.add(comicId)
+        }
+      }
+      resolveMessage.destroy()
 
       const current = ref<number>(0)
       const total = comicIds.size
@@ -88,7 +116,7 @@ export default defineComponent({
             value={inputString.value}
             onUpdate:value={(value) => (inputString.value = value)}
             type="textarea"
-            placeholder="漫画ID或链接，每行一个"
+            placeholder="漫画ID或链接（支持合集链接），每行一个"
             autosize={{ minRows: 10, maxRows: 10 }}
           />
         </NDialog>

@@ -28,6 +28,28 @@ pub struct Config {
     pub use_original_filename: bool,
     pub api_domain_mode: ApiDomainMode,
     pub custom_api_domain: String,
+    /// 一键整理：参考库目录（记住上次选择）
+    #[serde(default)]
+    pub organize_ref_dir: PathBuf,
+    /// 一键整理：合并/整理的目标目录（记住上次选择）
+    #[serde(default)]
+    pub organize_merge_dir: PathBuf,
+    /// 一键整理：exhentai 数据库文件（记住上次选择）
+    #[serde(default)]
+    pub organize_db_path: PathBuf,
+    /// 移动到漫画库：漫画目录（exhentai 的 library，记住上次选择）
+    #[serde(default)]
+    pub organize_library_dir: PathBuf,
+    /// 移动到漫画库：封面输出目录（exhentai 的 cover，记住上次选择）
+    #[serde(default)]
+    pub organize_cover_dir: PathBuf,
+    /// 移动到漫画库：ehem 元数据库 metadata.sqlite（界面标签来源，记住上次选择）
+    /// 对应 exhentai-manga-manager 的 setting.json 里 metadataPath 目录下的 metadata.sqlite
+    #[serde(default)]
+    pub organize_metadata_db_path: PathBuf,
+    /// 是否在启动时自动打开 WebView 调试面板（默认关闭，需 devtools feature）
+    #[serde(default)]
+    pub open_devtools: bool,
 }
 
 impl Config {
@@ -108,6 +130,13 @@ impl Config {
             use_original_filename: false,
             api_domain_mode: ApiDomainMode::Default,
             custom_api_domain: DEFAULT_API_DOMAIN.to_string(),
+            organize_ref_dir: PathBuf::new(),
+            organize_merge_dir: PathBuf::new(),
+            organize_db_path: PathBuf::new(),
+            organize_library_dir: PathBuf::new(),
+            organize_cover_dir: PathBuf::new(),
+            organize_metadata_db_path: PathBuf::new(),
+            open_devtools: false,
         }
     }
 }

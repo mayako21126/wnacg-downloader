@@ -1,8 +1,9 @@
 import { computed, defineComponent, PropType } from 'vue'
-import { NButton, ButtonProps } from 'naive-ui'
+import { NButton, ButtonProps, useMessage } from 'naive-ui'
 import { useStore } from '../store.ts'
 import { ProgressData } from '../types.ts'
 import { commands } from '../bindings.ts'
+import { downloadCollection } from '../collection.ts'
 
 export default defineComponent({
   name: 'DownloadButton',
@@ -30,6 +31,7 @@ export default defineComponent({
   },
   setup(props) {
     const store = useStore()
+    const message = useMessage()
 
     const comicProgress = computed<ProgressData | undefined>(() => {
       return store.progresses.get(props.comicId)
@@ -66,6 +68,14 @@ export default defineComponent({
           console.error(result.error)
         }
       } else {
+        // 卡片上的一键下载同样可能是合集，先展开
+        const handled = await downloadCollection(props.comicId, store.config?.batchDownloadIntervalMs ?? 0, {
+          onSuccess: (text) => message.success(text),
+          onError: (text) => message.error(text),
+        })
+        if (handled) {
+          return
+        }
         const result = await commands.getComic(props.comicId)
         if (result.status === 'error') {
           console.error(result.error)

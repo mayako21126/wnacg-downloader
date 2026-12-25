@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# 本地 Rust 工具链与依赖缓存（装在 D 盘项目内，避免占用 C 盘）
+.rust/
+src-tauri/target/
+# pnpm 依赖仓库与打包工具缓存（同样放 D 盘）
+.pnpm-store/
+.build-cache/
+# 绿色版输出（exe + WebView2Loader.dll）
+portable/

@@ -1,0 +1,3032 @@
+{
+  "sourceDir": "G:\\xj\\manga\\新建文件夹",
+  "mappings": [
+    {
+      "alias": "180R",
+      "canonical": "180R (いたおいつこ)"
+    },
+    {
+      "alias": "180R (いたおいつこ)",
+      "canonical": "180R (いたおいつこ)"
+    },
+    {
+      "alias": "50on!",
+      "canonical": "50on! (愛上陸)"
+    },
+    {
+      "alias": "50on! (愛上陸)",
+      "canonical": "50on! (愛上陸)"
+    },
+    {
+      "alias": "9x2",
+      "canonical": "9x2"
+    },
+    {
+      "alias": "AKAIMELON",
+      "canonical": "AKAIMELON"
+    },
+    {
+      "alias": "AKYS本舗",
+      "canonical": "AKYS本舗"
+    },
+    {
+      "alias": "AMAM",
+      "canonical": "AMAM (雨あられ)"
+    },
+    {
+      "alias": "AMAM (雨あられ)",
+      "canonical": "AMAM (雨あられ)"
+    },
+    {
+      "alias": "Alter Maschine",
+      "canonical": "Alter Maschine (鈍村)"
+    },
+    {
+      "alias": "Alter Maschine (鈍村)",
+      "canonical": "Alter Maschine (鈍村)"
+    },
+    {
+      "alias": "Ann",
+      "canonical": "Ann"
+    },
+    {
+      "alias": "Armjaw",
+      "canonical": "Armjaw (アアムジョー)"
+    },
+    {
+      "alias": "Armjaw (アアムジョー)",
+      "canonical": "Armjaw (アアムジョー)"
+    },
+    {
+      "alias": "B-Kyuu Site",
+      "canonical": "B-Kyuu Site (bkyu)"
+    },
+    {
+      "alias": "B-Kyuu Site (bkyu)",
+      "canonical": "B-Kyuu Site (bkyu)"
+    },
+    {
+      "alias": "BRAVE CHICKEN",
+      "canonical": "BRAVE CHICKEN (あれっくす)"
+    },
+    {
+      "alias": "BRAVE CHICKEN (あれっくす)",
+      "canonical": "BRAVE CHICKEN (あれっくす)"
+    },
+    {
+      "alias": "BlackGG",
+      "canonical": "BlackGG"
+    },
+    {
+      "alias": "CHOMA",
+      "canonical": "CHOMA"
+    },
+    {
+      "alias": "Charon",
+      "canonical": "Charon"
+    },
+    {
+      "alias": "DELTA BOX",
+      "canonical": "DELTA BOX (石田麻茶行)"
+    },
+    {
+      "alias": "DELTA BOX (石田麻茶行)",
+      "canonical": "DELTA BOX (石田麻茶行)"
+    },
+    {
+      "alias": "DL版",
+      "canonical": "DL版"
+    },
+    {
+      "alias": "DOLL PLAY",
+      "canonical": "DOLL PLAY (黒巣ガタリ)"
+    },
+    {
+      "alias": "DOLL PLAY (黒巣ガタリ)",
+      "canonical": "DOLL PLAY (黒巣ガタリ)"
+    },
+    {
+      "alias": "ELICA",
+      "canonical": "ELICA"
+    },
+    {
+      "alias": "ERECT TOUCH",
+      "canonical": "ERECT TOUCH (エレクトさわる)"
+    },
+    {
+      "alias": "ERECT TOUCH (エレクトさわる)",
+      "canonical": "ERECT TOUCH (エレクトさわる)"
+    },
+    {
+      "alias": "EXIT↑",
+      "canonical": "EXIT↑"
+    },
+    {
+      "alias": "Evork Festa",
+      "canonical": "Evork Festa (Drain, 井上七樹)"
+    },
+    {
+      "alias": "Evork Festa (Drain, 井上七樹)",
+      "canonical": "Evork Festa (Drain, 井上七樹)"
+    },
+    {
+      "alias": "F.W.ZHolic",
+      "canonical": "F.W.ZHolic (FAN)"
+    },
+    {
+      "alias": "F.W.ZHolic (FAN)",
+      "canonical": "F.W.ZHolic (FAN)"
+    },
+    {
+      "alias": "FAN",
+      "canonical": "FAN"
+    },
+    {
+      "alias": "Fishneak",
+      "canonical": "Fishneak (クロFn)"
+    },
+    {
+      "alias": "Fishneak (クロFn)",
+      "canonical": "Fishneak (クロFn)"
+    },
+    {
+      "alias": "Flieger",
+      "canonical": "Flieger (貂)"
+    },
+    {
+      "alias": "Flieger (貂)",
+      "canonical": "Flieger (貂)"
+    },
+    {
+      "alias": "HG 茶川",
+      "canonical": "HG 茶川"
+    },
+    {
+      "alias": "HIDARIkiki",
+      "canonical": "HIDARIkiki (傷希レイ)"
+    },
+    {
+      "alias": "HIDARIkiki (傷希レイ)",
+      "canonical": "HIDARIkiki (傷希レイ)"
+    },
+    {
+      "alias": "HOT CALPIS",
+      "canonical": "HOT CALPIS"
+    },
+    {
+      "alias": "IRON Y",
+      "canonical": "IRON Y (みつや)"
+    },
+    {
+      "alias": "IRON Y (みつや)",
+      "canonical": "IRON Y (みつや)"
+    },
+    {
+      "alias": "Iris art",
+      "canonical": "Iris art (戸田比佐也)"
+    },
+    {
+      "alias": "Iris art (戸田比佐也)",
+      "canonical": "Iris art (戸田比佐也)"
+    },
+    {
+      "alias": "JUNKセンター亀横ビル",
+      "canonical": "JUNKセンター亀横ビル"
+    },
+    {
+      "alias": "K-てん",
+      "canonical": "K-てん"
+    },
+    {
+      "alias": "KNUCKLE HEAD",
+      "canonical": "KNUCKLE HEAD (しょむ)"
+    },
+    {
+      "alias": "KNUCKLE HEAD (しょむ)",
+      "canonical": "KNUCKLE HEAD (しょむ)"
+    },
+    {
+      "alias": "LINDA",
+      "canonical": "LINDA"
+    },
+    {
+      "alias": "Lv.41",
+      "canonical": "Lv.41 (41)"
+    },
+    {
+      "alias": "Lv.41 (41)",
+      "canonical": "Lv.41 (41)"
+    },
+    {
+      "alias": "M",
+      "canonical": "M (天野雨乃)"
+    },
+    {
+      "alias": "M (天野雨乃)",
+      "canonical": "M (天野雨乃)"
+    },
+    {
+      "alias": "MAG館",
+      "canonical": "MAG館 (v-mag)"
+    },
+    {
+      "alias": "MAG館 (v-mag)",
+      "canonical": "MAG館 (v-mag)"
+    },
+    {
+      "alias": "NABURU",
+      "canonical": "NABURU"
+    },
+    {
+      "alias": "NT00",
+      "canonical": "NT00"
+    },
+    {
+      "alias": "NTRMAN",
+      "canonical": "NTRMAN"
+    },
+    {
+      "alias": "NTRシステム",
+      "canonical": "NTRシステム (ねっとりP太郎)"
+    },
+    {
+      "alias": "NTRシステム (ねっとりP太郎)",
+      "canonical": "NTRシステム (ねっとりP太郎)"
+    },
+    {
+      "alias": "NTラボ",
+      "canonical": "NTラボ (NTロボ)"
+    },
+    {
+      "alias": "NTラボ (NTロボ)",
+      "canonical": "NTラボ (NTロボ)"
+    },
+    {
+      "alias": "Nightmare Express-悪夢の宅配便-",
+      "canonical": "Nightmare Express-悪夢の宅配便-"
+    },
+    {
+      "alias": "Nodo",
+      "canonical": "Nodo (Puzenketsu)"
+    },
+    {
+      "alias": "Nodo (Puzenketsu)",
+      "canonical": "Nodo (Puzenketsu)"
+    },
+    {
+      "alias": "O157",
+      "canonical": "O157"
+    },
+    {
+      "alias": "OVing",
+      "canonical": "OVing (おぶい)"
+    },
+    {
+      "alias": "OVing (おぶい)",
+      "canonical": "OVing (おぶい)"
+    },
+    {
+      "alias": "Papuka",
+      "canonical": "Papuka (シビレヒツジ)"
+    },
+    {
+      "alias": "Papuka (シビレヒツジ)",
+      "canonical": "Papuka (シビレヒツジ)"
+    },
+    {
+      "alias": "Pinkjoe",
+      "canonical": "Pinkjoe"
+    },
+    {
+      "alias": "Riん",
+      "canonical": "Riん"
+    },
+    {
+      "alias": "SHAY-CONE",
+      "canonical": "SHAY-CONE (ぽっこら)"
+    },
+    {
+      "alias": "SHAY-CONE (ぽっこら)",
+      "canonical": "SHAY-CONE (ぽっこら)"
+    },
+    {
+      "alias": "SINK",
+      "canonical": "SINK"
+    },
+    {
+      "alias": "SOUND MILK",
+      "canonical": "SOUND MILK (おとちち)"
+    },
+    {
+      "alias": "SOUND MILK (おとちち)",
+      "canonical": "SOUND MILK (おとちち)"
+    },
+    {
+      "alias": "September",
+      "canonical": "September (三九)"
+    },
+    {
+      "alias": "September (三九)",
+      "canonical": "September (三九)"
+    },
+    {
+      "alias": "Sistny&Anasis",
+      "canonical": "Sistny&Anasis"
+    },
+    {
+      "alias": "Studio TAGATA",
+      "canonical": "Studio TAGATA (よんたろう)"
+    },
+    {
+      "alias": "Studio TAGATA (よんたろう)",
+      "canonical": "Studio TAGATA (よんたろう)"
+    },
+    {
+      "alias": "TOMO",
+      "canonical": "TOMO"
+    },
+    {
+      "alias": "TYPE.90",
+      "canonical": "TYPE.90"
+    },
+    {
+      "alias": "U.R.C",
+      "canonical": "U.R.C (桃屋しょう猫)"
+    },
+    {
+      "alias": "U.R.C (桃屋しょう猫)",
+      "canonical": "U.R.C (桃屋しょう猫)"
+    },
+    {
+      "alias": "UTUシステムズ",
+      "canonical": "UTUシステムズ"
+    },
+    {
+      "alias": "Vadass",
+      "canonical": "Vadass (おるとろ)"
+    },
+    {
+      "alias": "Vadass (おるとろ)",
+      "canonical": "Vadass (おるとろ)"
+    },
+    {
+      "alias": "Ver9",
+      "canonical": "Ver9"
+    },
+    {
+      "alias": "Xenoms",
+      "canonical": "Xenoms"
+    },
+    {
+      "alias": "YOSHITORA",
+      "canonical": "YOSHITORA"
+    },
+    {
+      "alias": "Yuzhou",
+      "canonical": "Yuzhou"
+    },
+    {
+      "alias": "blue soda",
+      "canonical": "blue soda"
+    },
+    {
+      "alias": "catastrophe.",
+      "canonical": "catastrophe. (ハルサワ)"
+    },
+    {
+      "alias": "catastrophe. (ハルサワ)",
+      "canonical": "catastrophe. (ハルサワ)"
+    },
+    {
+      "alias": "five",
+      "canonical": "five (あまやかん)"
+    },
+    {
+      "alias": "five (あまやかん)",
+      "canonical": "five (あまやかん)"
+    },
+    {
+      "alias": "hachi",
+      "canonical": "hachi"
+    },
+    {
+      "alias": "jill",
+      "canonical": "jill"
+    },
+    {
+      "alias": "laliberte",
+      "canonical": "laliberte"
+    },
+    {
+      "alias": "maple号",
+      "canonical": "maple号"
+    },
+    {
+      "alias": "nobu",
+      "canonical": "nobu"
+    },
+    {
+      "alias": "other",
+      "canonical": "other"
+    },
+    {
+      "alias": "reo",
+      "canonical": "reo"
+    },
+    {
+      "alias": "sand",
+      "canonical": "sand (浅ひるゆう)"
+    },
+    {
+      "alias": "sand (浅ひるゆう)",
+      "canonical": "sand (浅ひるゆう)"
+    },
+    {
+      "alias": "soso嗖嗖",
+      "canonical": "soso嗖嗖"
+    },
+    {
+      "alias": "wuming",
+      "canonical": "wuming"
+    },
+    {
+      "alias": "あいの智絵",
+      "canonical": "あいの智絵"
+    },
+    {
+      "alias": "あしたからがんばる",
+      "canonical": "あしたからがんばる"
+    },
+    {
+      "alias": "あぶらかたぶら",
+      "canonical": "あぶらかたぶら (ぱぴぷにょん)"
+    },
+    {
+      "alias": "あぶらかたぶら (ぱぴぷにょん)",
+      "canonical": "あぶらかたぶら (ぱぴぷにょん)"
+    },
+    {
+      "alias": "あべもりおか",
+      "canonical": "あべもりおか"
+    },
+    {
+      "alias": "あらくれ",
+      "canonical": "あらくれ"
+    },
+    {
+      "alias": "あらくれた者たち",
+      "canonical": "あらくれた者たち (あらくれ)"
+    },
+    {
+      "alias": "あらくれた者たち (あらくれ)",
+      "canonical": "あらくれた者たち (あらくれ)"
+    },
+    {
+      "alias": "あ～る工房",
+      "canonical": "あ～る工房 (あ～る氏)"
+    },
+    {
+      "alias": "あ～る工房 (あ～る氏)",
+      "canonical": "あ～る工房 (あ～る氏)"
+    },
+    {
+      "alias": "いきぎれ商会",
+      "canonical": "いきぎれ商会 (れんする)"
+    },
+    {
+      "alias": "いきぎれ商会 (れんする)",
+      "canonical": "いきぎれ商会 (れんする)"
+    },
+    {
+      "alias": "いんちきベーカリー",
+      "canonical": "いんちきベーカリー (ナスティー)"
+    },
+    {
+      "alias": "いんちきベーカリー (ナスティー)",
+      "canonical": "いんちきベーカリー (ナスティー)"
+    },
+    {
+      "alias": "いーといん",
+      "canonical": "いーといん (といん)"
+    },
+    {
+      "alias": "いーといん (といん)",
+      "canonical": "いーといん (といん)"
+    },
+    {
+      "alias": "うに屋ぁ",
+      "canonical": "うに屋ぁ (いきなりもじお)"
+    },
+    {
+      "alias": "うに屋ぁ (いきなりもじお)",
+      "canonical": "うに屋ぁ (いきなりもじお)"
+    },
+    {
+      "alias": "うらのひきだし",
+      "canonical": "うらのひきだし (うらの、ニジィー)"
+    },
+    {
+      "alias": "うらのひきだし (うらの)",
+      "canonical": "うらのひきだし (うらの、ニジィー)"
+    },
+    {
+      "alias": "うらのひきだし (ニジィー)",
+      "canonical": "うらのひきだし (うらの、ニジィー)"
+    },
+    {
+      "alias": "うるう島",
+      "canonical": "うるう島 (うるう島呼音)"
+    },
+    {
+      "alias": "うるう島 (うるう島呼音)",
+      "canonical": "うるう島 (うるう島呼音)"
+    },
+    {
+      "alias": "えいとまん",
+      "canonical": "えいとまん"
+    },
+    {
+      "alias": "えすけーぷ!",
+      "canonical": "えすけーぷ!"
+    },
+    {
+      "alias": "えだ",
+      "canonical": "えだ"
+    },
+    {
+      "alias": "えびのインプラント",
+      "canonical": "えびのインプラント (シュリンプケーキ)"
+    },
+    {
+      "alias": "えびのインプラント (シュリンプケーキ)",
+      "canonical": "えびのインプラント (シュリンプケーキ)"
+    },
+    {
+      "alias": "えるうなぎ",
+      "canonical": "えるうなぎ (えるう)"
+    },
+    {
+      "alias": "えるうなぎ (えるう)",
+      "canonical": "えるうなぎ (えるう)"
+    },
+    {
+      "alias": "えれ２エアロ",
+      "canonical": "えれ２エアロ"
+    },
+    {
+      "alias": "おおじ主",
+      "canonical": "おおじ主 (竜太)"
+    },
+    {
+      "alias": "おおじ主 (竜太)",
+      "canonical": "おおじ主 (竜太)"
+    },
+    {
+      "alias": "おたべ★ダイナマイツ",
+      "canonical": "おたべ★ダイナマイツ (おたべさくら)"
+    },
+    {
+      "alias": "おたべ★ダイナマイツ (おたべさくら)",
+      "canonical": "おたべ★ダイナマイツ (おたべさくら)"
+    },
+    {
+      "alias": "おっと",
+      "canonical": "おっと"
+    },
+    {
+      "alias": "おとちち",
+      "canonical": "おとちち"
+    },
+    {
+      "alias": "おわそび",
+      "canonical": "おわそび"
+    },
+    {
+      "alias": "お猿の脳みそ",
+      "canonical": "お猿の脳みそ (ロケットモンキー)"
+    },
+    {
+      "alias": "お猿の脳みそ (ロケットモンキー)",
+      "canonical": "お猿の脳みそ (ロケットモンキー)"
+    },
+    {
+      "alias": "かいせんどんぶり",
+      "canonical": "かいせんどんぶり"
+    },
+    {
+      "alias": "かにぱい",
+      "canonical": "かにぱい"
+    },
+    {
+      "alias": "かゆみ止め",
+      "canonical": "かゆみ止め"
+    },
+    {
+      "alias": "からすま弐式",
+      "canonical": "からすま弐式"
+    },
+    {
+      "alias": "かるきやカンパニー",
+      "canonical": "かるきやカンパニー (かるきや)"
+    },
+    {
+      "alias": "かるきやカンパニー (かるきや)",
+      "canonical": "かるきやカンパニー (かるきや)"
+    },
+    {
+      "alias": "がらくた少女",
+      "canonical": "がらくた少女 (三糸シド)"
+    },
+    {
+      "alias": "がらくた少女 (三糸シド)",
+      "canonical": "がらくた少女 (三糸シド)"
+    },
+    {
+      "alias": "きつぎ",
+      "canonical": "きつぎ"
+    },
+    {
+      "alias": "きゃっと★たわぁー",
+      "canonical": "きゃっと★たわぁー (にゃご丸)"
+    },
+    {
+      "alias": "きゃっと★たわぁー (にゃご丸)",
+      "canonical": "きゃっと★たわぁー (にゃご丸)"
+    },
+    {
+      "alias": "きるきん",
+      "canonical": "きるきん"
+    },
+    {
+      "alias": "くすとむ",
+      "canonical": "くすとむ"
+    },
+    {
+      "alias": "こおろぎコミックス",
+      "canonical": "こおろぎコミックス (うろん)"
+    },
+    {
+      "alias": "こおろぎコミックス (うろん)",
+      "canonical": "こおろぎコミックス (うろん)"
+    },
+    {
+      "alias": "ここのき奈緒",
+      "canonical": "ここのき奈緒"
+    },
+    {
+      "alias": "こちょこちょ高校",
+      "canonical": "こちょこちょ高校 (梵典)"
+    },
+    {
+      "alias": "こちょこちょ高校 (梵典)",
+      "canonical": "こちょこちょ高校 (梵典)"
+    },
+    {
+      "alias": "ごしっぷごしっく",
+      "canonical": "ごしっぷごしっく (ししじ)"
+    },
+    {
+      "alias": "ごしっぷごしっく (ししじ)",
+      "canonical": "ごしっぷごしっく (ししじ)"
+    },
+    {
+      "alias": "さくらんぼ農園",
+      "canonical": "さくらんぼ農園 (魂童夢)"
+    },
+    {
+      "alias": "さくらんぼ農園 (魂童夢)",
+      "canonical": "さくらんぼ農園 (魂童夢)"
+    },
+    {
+      "alias": "さざれいと",
+      "canonical": "さざれいと (大仲いと)"
+    },
+    {
+      "alias": "さざれいと (大仲いと)",
+      "canonical": "さざれいと (大仲いと)"
+    },
+    {
+      "alias": "さしみ",
+      "canonical": "さしみ"
+    },
+    {
+      "alias": "さしみ定食",
+      "canonical": "さしみ定食 (さしみ)"
+    },
+    {
+      "alias": "さしみ定食 (さしみ)",
+      "canonical": "さしみ定食 (さしみ)"
+    },
+    {
+      "alias": "さなづら同人誌発行所",
+      "canonical": "さなづら同人誌発行所 (さなづらひろゆき)"
+    },
+    {
+      "alias": "さなづら同人誌発行所 (さなづらひろゆき)",
+      "canonical": "さなづら同人誌発行所 (さなづらひろゆき)"
+    },
+    {
+      "alias": "さんかくエプロン",
+      "canonical": "さんかくエプロン (山文京伝、有無らひ)"
+    },
+    {
+      "alias": "さんかくエプロン (山文京伝、有無らひ)",
+      "canonical": "さんかくエプロン (山文京伝、有無らひ)"
+    },
+    {
+      "alias": "さーくるスパイス",
+      "canonical": "さーくるスパイス"
+    },
+    {
+      "alias": "さ抜き",
+      "canonical": "さ抜き"
+    },
+    {
+      "alias": "しおじ",
+      "canonical": "しおじ"
+    },
+    {
+      "alias": "しっとりボウズ",
+      "canonical": "しっとりボウズ"
+    },
+    {
+      "alias": "しのり屋",
+      "canonical": "しのり屋 (しのり)"
+    },
+    {
+      "alias": "しのり屋 (しのり)",
+      "canonical": "しのり屋 (しのり)"
+    },
+    {
+      "alias": "しゅにち関数",
+      "canonical": "しゅにち関数 (しゅにち, 武田弘光)"
+    },
+    {
+      "alias": "しゅにち関数 (しゅにち, 武田弘光)",
+      "canonical": "しゅにち関数 (しゅにち, 武田弘光)"
+    },
+    {
+      "alias": "しょむ",
+      "canonical": "しょむ"
+    },
+    {
+      "alias": "しーまん",
+      "canonical": "しーまん"
+    },
+    {
+      "alias": "じゃみんぐ",
+      "canonical": "じゃみんぐ"
+    },
+    {
+      "alias": "すめるすらいく",
+      "canonical": "すめるすらいく"
+    },
+    {
+      "alias": "せきれい33",
+      "canonical": "せきれい33"
+    },
+    {
+      "alias": "せぶんがー",
+      "canonical": "せぶんがー"
+    },
+    {
+      "alias": "そーぼーきん",
+      "canonical": "そーぼーきん (のびしろ)"
+    },
+    {
+      "alias": "そーぼーきん (のびしろ)",
+      "canonical": "そーぼーきん (のびしろ)"
+    },
+    {
+      "alias": "ぞんだ",
+      "canonical": "ぞんだ"
+    },
+    {
+      "alias": "たかし",
+      "canonical": "たかし"
+    },
+    {
+      "alias": "たことかいと",
+      "canonical": "たことかいと"
+    },
+    {
+      "alias": "たなか屋",
+      "canonical": "たなか屋 (たなかイチミ)"
+    },
+    {
+      "alias": "たなか屋 (たなかイチミ)",
+      "canonical": "たなか屋 (たなかイチミ)"
+    },
+    {
+      "alias": "たぬきんぐすりーぷ",
+      "canonical": "たぬきんぐすりーぷ (ドラチェフ)"
+    },
+    {
+      "alias": "たぬきんぐすりーぷ (ドラチェフ)",
+      "canonical": "たぬきんぐすりーぷ (ドラチェフ)"
+    },
+    {
+      "alias": "たまごやき",
+      "canonical": "たまごやき"
+    },
+    {
+      "alias": "たろバウム",
+      "canonical": "たろバウム"
+    },
+    {
+      "alias": "だらぶち堂",
+      "canonical": "だらぶち堂 (だらぶち)"
+    },
+    {
+      "alias": "だらぶち堂 (だらぶち)",
+      "canonical": "だらぶち堂 (だらぶち)"
+    },
+    {
+      "alias": "ちゃえ",
+      "canonical": "ちゃえ"
+    },
+    {
+      "alias": "ちょっとB専",
+      "canonical": "ちょっとB専"
+    },
+    {
+      "alias": "つぼや",
+      "canonical": "つぼや"
+    },
+    {
+      "alias": "つるつるいっぱい",
+      "canonical": "つるつるいっぱい"
+    },
+    {
+      "alias": "てぃが。",
+      "canonical": "てぃが。"
+    },
+    {
+      "alias": "てぃらみすたると",
+      "canonical": "てぃらみすたると (一弘)"
+    },
+    {
+      "alias": "てぃらみすたると (一弘)",
+      "canonical": "てぃらみすたると (一弘)"
+    },
+    {
+      "alias": "とっくうき1号",
+      "canonical": "とっくうき1号 (せぶんがー)"
+    },
+    {
+      "alias": "とっくうき1号 (せぶんがー)",
+      "canonical": "とっくうき1号 (せぶんがー)"
+    },
+    {
+      "alias": "とろとろ夢ばなな",
+      "canonical": "とろとろ夢ばなな (夢木ばなな)"
+    },
+    {
+      "alias": "とろとろ夢ばなな (夢木ばなな)",
+      "canonical": "とろとろ夢ばなな (夢木ばなな)"
+    },
+    {
+      "alias": "とろぷっち",
+      "canonical": "とろぷっち"
+    },
+    {
+      "alias": "どろん",
+      "canonical": "どろん"
+    },
+    {
+      "alias": "どんだけい",
+      "canonical": "どんだけい"
+    },
+    {
+      "alias": "なだゆい",
+      "canonical": "なだゆい"
+    },
+    {
+      "alias": "なだゆい屋",
+      "canonical": "なだゆい屋 (なだゆい)"
+    },
+    {
+      "alias": "なだゆい屋 (なだゆい)",
+      "canonical": "なだゆい屋 (なだゆい)"
+    },
+    {
+      "alias": "なななな",
+      "canonical": "なななな (なんなる)"
+    },
+    {
+      "alias": "なななな (なんなる)",
+      "canonical": "なななな (なんなる)"
+    },
+    {
+      "alias": "なまけもの騎士団",
+      "canonical": "なまけもの騎士団 (田中あじ)"
+    },
+    {
+      "alias": "なまけもの騎士団 (田中あじ)",
+      "canonical": "なまけもの騎士団 (田中あじ)"
+    },
+    {
+      "alias": "にぎりうさぎ",
+      "canonical": "にぎりうさぎ"
+    },
+    {
+      "alias": "にゃんどろ星",
+      "canonical": "にゃんどろ星"
+    },
+    {
+      "alias": "にゃん太",
+      "canonical": "にゃん太"
+    },
+    {
+      "alias": "ねことはと",
+      "canonical": "ねことはと (鳩矢豆七)"
+    },
+    {
+      "alias": "ねことはと (鳩矢豆七)",
+      "canonical": "ねことはと (鳩矢豆七)"
+    },
+    {
+      "alias": "ねごろ屋",
+      "canonical": "ねごろ屋"
+    },
+    {
+      "alias": "ねとられルージュ",
+      "canonical": "ねとられルージュ"
+    },
+    {
+      "alias": "はいとく先生",
+      "canonical": "はいとく先生"
+    },
+    {
+      "alias": "はたけのお肉",
+      "canonical": "はたけのお肉 (みな本)"
+    },
+    {
+      "alias": "はたけのお肉 (みな本)",
+      "canonical": "はたけのお肉 (みな本)"
+    },
+    {
+      "alias": "はちの八八",
+      "canonical": "はちの八八"
+    },
+    {
+      "alias": "はよしねま",
+      "canonical": "はよしねま (越山弱衰)"
+    },
+    {
+      "alias": "はよしねま (越山弱衰)",
+      "canonical": "はよしねま (越山弱衰)"
+    },
+    {
+      "alias": "はらぺこ定食",
+      "canonical": "はらぺこ定食"
+    },
+    {
+      "alias": "はるはる堂",
+      "canonical": "はるはる堂"
+    },
+    {
+      "alias": "ぱるぷんて",
+      "canonical": "ぱるぷんて (深田拓士)"
+    },
+    {
+      "alias": "ぱるぷんて (深田拓士)",
+      "canonical": "ぱるぷんて (深田拓士)"
+    },
+    {
+      "alias": "ぱんぢゃたわー",
+      "canonical": "ぱんぢゃたわー (けーたろーひみがな)"
+    },
+    {
+      "alias": "ぱんぢゃたわー (けーたろーひみがな)",
+      "canonical": "ぱんぢゃたわー (けーたろーひみがな)"
+    },
+    {
+      "alias": "ひっさつわざ",
+      "canonical": "ひっさつわざ (ひっさつくん)"
+    },
+    {
+      "alias": "ひっさつわざ (ひっさつくん)",
+      "canonical": "ひっさつわざ (ひっさつくん)"
+    },
+    {
+      "alias": "ふずめ",
+      "canonical": "ふずめ"
+    },
+    {
+      "alias": "ぶた小屋",
+      "canonical": "ぶた小屋 (ケミガワ)"
+    },
+    {
+      "alias": "ぶた小屋 (ケミガワ)",
+      "canonical": "ぶた小屋 (ケミガワ)"
+    },
+    {
+      "alias": "ぷっぷくぷー",
+      "canonical": "ぷっぷくぷー (可哀想)"
+    },
+    {
+      "alias": "ぷっぷくぷー (可哀想)",
+      "canonical": "ぷっぷくぷー (可哀想)"
+    },
+    {
+      "alias": "ぷにふかうめ",
+      "canonical": "ぷにふかうめ"
+    },
+    {
+      "alias": "ほたてちゃんぽん",
+      "canonical": "ほたてちゃんぽん (ほたてちゃん)"
+    },
+    {
+      "alias": "ほたてちゃんぽん (ほたてちゃん)",
+      "canonical": "ほたてちゃんぽん (ほたてちゃん)"
+    },
+    {
+      "alias": "ぽっこら",
+      "canonical": "ぽっこら"
+    },
+    {
+      "alias": "まぐマグま",
+      "canonical": "まぐマグま"
+    },
+    {
+      "alias": "まごの亭",
+      "canonical": "まごの亭 (夏庵)"
+    },
+    {
+      "alias": "まごの亭 (夏庵)",
+      "canonical": "まごの亭 (夏庵)"
+    },
+    {
+      "alias": "ましゅまろ団",
+      "canonical": "ましゅまろ団"
+    },
+    {
+      "alias": "まるちぃず",
+      "canonical": "まるちぃず (るんるん)"
+    },
+    {
+      "alias": "まるちぃず (るんるん)",
+      "canonical": "まるちぃず (るんるん)"
+    },
+    {
+      "alias": "まろん☆まろん",
+      "canonical": "まろん☆まろん"
+    },
+    {
+      "alias": "みきこまち",
+      "canonical": "みきこまち"
+    },
+    {
+      "alias": "みっつまん",
+      "canonical": "みっつまん (KANIKORO、こみちぽた)"
+    },
+    {
+      "alias": "みっつまん (KANIKORO)",
+      "canonical": "みっつまん (KANIKORO、こみちぽた)"
+    },
+    {
+      "alias": "みっつまん (こみちぽた)",
+      "canonical": "みっつまん (KANIKORO、こみちぽた)"
+    },
+    {
+      "alias": "みとれいゆ",
+      "canonical": "みとれいゆ"
+    },
+    {
+      "alias": "みやびつづる部",
+      "canonical": "みやびつづる部 (みやびつづる)"
+    },
+    {
+      "alias": "みやびつづる部 (みやびつづる)",
+      "canonical": "みやびつづる部 (みやびつづる)"
+    },
+    {
+      "alias": "みるくそーせーじ",
+      "canonical": "みるくそーせーじ"
+    },
+    {
+      "alias": "むうんるうらあ",
+      "canonical": "むうんるうらあ (月野定規)"
+    },
+    {
+      "alias": "むうんるうらあ (月野定規)",
+      "canonical": "むうんるうらあ (月野定規)"
+    },
+    {
+      "alias": "むらむら村ソン",
+      "canonical": "むらむら村ソン (にぼ煮干)"
+    },
+    {
+      "alias": "むらむら村ソン (にぼ煮干)",
+      "canonical": "むらむら村ソン (にぼ煮干)"
+    },
+    {
+      "alias": "むら・むら",
+      "canonical": "むら・むら"
+    },
+    {
+      "alias": "めいの母",
+      "canonical": "めいの母"
+    },
+    {
+      "alias": "もちんち",
+      "canonical": "もちんち (も)"
+    },
+    {
+      "alias": "もちんち (も)",
+      "canonical": "もちんち (も)"
+    },
+    {
+      "alias": "もぷもぷ",
+      "canonical": "もぷもぷ"
+    },
+    {
+      "alias": "ももまろ",
+      "canonical": "ももまろ"
+    },
+    {
+      "alias": "やまばたけ",
+      "canonical": "やまばたけ"
+    },
+    {
+      "alias": "やればできる娘。",
+      "canonical": "やればできる娘。"
+    },
+    {
+      "alias": "ゆりこくらぶ",
+      "canonical": "ゆりこくらぶ"
+    },
+    {
+      "alias": "ゆーほく。",
+      "canonical": "ゆーほく。"
+    },
+    {
+      "alias": "よもだよもJAPAN",
+      "canonical": "よもだよもJAPAN (よもだよも)"
+    },
+    {
+      "alias": "よもだよもJAPAN (よもだよも)",
+      "canonical": "よもだよもJAPAN (よもだよも)"
+    },
+    {
+      "alias": "らぷらんど",
+      "canonical": "らぷらんど"
+    },
+    {
+      "alias": "りふれぼコミック",
+      "canonical": "りふれぼコミック (むちぱん)"
+    },
+    {
+      "alias": "りふれぼコミック (むちぱん)",
+      "canonical": "りふれぼコミック (むちぱん)"
+    },
+    {
+      "alias": "るていん",
+      "canonical": "るていん"
+    },
+    {
+      "alias": "るるえぱあにまーと",
+      "canonical": "るるえぱあにまーと (るるえぱ)"
+    },
+    {
+      "alias": "るるえぱあにまーと (るるえぱ)",
+      "canonical": "るるえぱあにまーと (るるえぱ)"
+    },
+    {
+      "alias": "れむ",
+      "canonical": "れむ"
+    },
+    {
+      "alias": "ろいやるびっち",
+      "canonical": "ろいやるびっち (haruhisky)"
+    },
+    {
+      "alias": "ろいやるびっち (haruhisky)",
+      "canonical": "ろいやるびっち (haruhisky)"
+    },
+    {
+      "alias": "わとそん堂",
+      "canonical": "わとそん堂"
+    },
+    {
+      "alias": "んほぉおおおぉおおおおおお♥おっ♥おっ♥",
+      "canonical": "んほぉおおおぉおおおおおお♥おっ♥おっ♥ (おおさわらさだお)"
+    },
+    {
+      "alias": "んほぉおおおぉおおおおおお♥おっ♥おっ♥ (おおさわらさだお)",
+      "canonical": "んほぉおおおぉおおおおおお♥おっ♥おっ♥ (おおさわらさだお)"
+    },
+    {
+      "alias": "んほぉ痴態",
+      "canonical": "んほぉ痴態 (エマーソン)"
+    },
+    {
+      "alias": "んほぉ痴態 (エマーソン)",
+      "canonical": "んほぉ痴態 (エマーソン)"
+    },
+    {
+      "alias": "アイソカーブ",
+      "canonical": "アイソカーブ (アレグロ)"
+    },
+    {
+      "alias": "アイソカーブ (アレグロ)",
+      "canonical": "アイソカーブ (アレグロ)"
+    },
+    {
+      "alias": "アキレルショウジョ",
+      "canonical": "アキレルショウジョ (アキレ)"
+    },
+    {
+      "alias": "アキレルショウジョ (アキレ)",
+      "canonical": "アキレルショウジョ (アキレ)"
+    },
+    {
+      "alias": "アスハー",
+      "canonical": "アスハー"
+    },
+    {
+      "alias": "アヘ丸",
+      "canonical": "アヘ丸"
+    },
+    {
+      "alias": "アマタニハルカ",
+      "canonical": "アマタニハルカ"
+    },
+    {
+      "alias": "アルティエーヌ",
+      "canonical": "アルティエーヌ"
+    },
+    {
+      "alias": "アルプス一万堂",
+      "canonical": "アルプス一万堂"
+    },
+    {
+      "alias": "アルマロッソ",
+      "canonical": "アルマロッソ"
+    },
+    {
+      "alias": "アレグロ",
+      "canonical": "アレグロ"
+    },
+    {
+      "alias": "イジイセ",
+      "canonical": "イジイセ"
+    },
+    {
+      "alias": "イズミノアル",
+      "canonical": "イズミノアル"
+    },
+    {
+      "alias": "イナフミン",
+      "canonical": "イナフミン (矢来あきら)"
+    },
+    {
+      "alias": "イナフミン (矢来あきら)",
+      "canonical": "イナフミン (矢来あきら)"
+    },
+    {
+      "alias": "インプリズン",
+      "canonical": "インプリズン (佐々木幽閉)"
+    },
+    {
+      "alias": "インプリズン (佐々木幽閉)",
+      "canonical": "インプリズン (佐々木幽閉)"
+    },
+    {
+      "alias": "ウエノ直哉",
+      "canonical": "ウエノ直哉"
+    },
+    {
+      "alias": "エアリーソックス・艶",
+      "canonical": "エアリーソックス・艶"
+    },
+    {
+      "alias": "エイトビート",
+      "canonical": "エイトビート (伊藤エイト)"
+    },
+    {
+      "alias": "エイトビート (伊藤エイト)",
+      "canonical": "エイトビート (伊藤エイト)"
+    },
+    {
+      "alias": "エス書店",
+      "canonical": "エス書店 (さんい)"
+    },
+    {
+      "alias": "エス書店 (さんい)",
+      "canonical": "エス書店 (さんい)"
+    },
+    {
+      "alias": "エロマフィア",
+      "canonical": "エロマフィア (江戸しげズ)"
+    },
+    {
+      "alias": "エロマフィア (江戸しげズ)",
+      "canonical": "エロマフィア (江戸しげズ)"
+    },
+    {
+      "alias": "エロ乞食",
+      "canonical": "エロ乞食"
+    },
+    {
+      "alias": "エンリケ",
+      "canonical": "エンリケ"
+    },
+    {
+      "alias": "オイスター",
+      "canonical": "オイスター (Oyster)"
+    },
+    {
+      "alias": "オイスター (Oyster)",
+      "canonical": "オイスター (Oyster)"
+    },
+    {
+      "alias": "オジィ",
+      "canonical": "オジィ"
+    },
+    {
+      "alias": "オフロ屋",
+      "canonical": "オフロ屋 (ラフロ)"
+    },
+    {
+      "alias": "オフロ屋 (ラフロ)",
+      "canonical": "オフロ屋 (ラフロ)"
+    },
+    {
+      "alias": "オミズチヒロ",
+      "canonical": "オミズチヒロ"
+    },
+    {
+      "alias": "オロボーイ",
+      "canonical": "オロボーイ"
+    },
+    {
+      "alias": "カスガ",
+      "canonical": "カスガ"
+    },
+    {
+      "alias": "カネヤマシン",
+      "canonical": "カネヤマシン"
+    },
+    {
+      "alias": "カルムアトモスフィア",
+      "canonical": "カルムアトモスフィア (しんや)"
+    },
+    {
+      "alias": "カルムアトモスフィア (しんや)",
+      "canonical": "カルムアトモスフィア (しんや)"
+    },
+    {
+      "alias": "ガガーリン吉",
+      "canonical": "ガガーリン吉"
+    },
+    {
+      "alias": "キャブレター",
+      "canonical": "キャブレター"
+    },
+    {
+      "alias": "クライムクラウン",
+      "canonical": "クライムクラウン"
+    },
+    {
+      "alias": "グレートキャニオン",
+      "canonical": "グレートキャニオン (ディープバレー)"
+    },
+    {
+      "alias": "グレートキャニオン (ディープバレー)",
+      "canonical": "グレートキャニオン (ディープバレー)"
+    },
+    {
+      "alias": "ケオヤ",
+      "canonical": "ケオヤ"
+    },
+    {
+      "alias": "ゲズンタイト",
+      "canonical": "ゲズンタイト"
+    },
+    {
+      "alias": "ゲルピン",
+      "canonical": "ゲルピン (水無月十三)"
+    },
+    {
+      "alias": "ゲルピン (水無月十三)",
+      "canonical": "ゲルピン (水無月十三)"
+    },
+    {
+      "alias": "ゴールデンバズーカ",
+      "canonical": "ゴールデンバズーカ (ガガーリン吉)"
+    },
+    {
+      "alias": "ゴールデンバズーカ (ガガーリン吉)",
+      "canonical": "ゴールデンバズーカ (ガガーリン吉)"
+    },
+    {
+      "alias": "サムライバナナ",
+      "canonical": "サムライバナナ (宮本ムガ)"
+    },
+    {
+      "alias": "サムライバナナ (宮本ムガ)",
+      "canonical": "サムライバナナ (宮本ムガ)"
+    },
+    {
+      "alias": "サークルめでをい",
+      "canonical": "サークルめでをい"
+    },
+    {
+      "alias": "ザキザラキ",
+      "canonical": "ザキザラキ"
+    },
+    {
+      "alias": "シニストラ",
+      "canonical": "シニストラ (江田)"
+    },
+    {
+      "alias": "シニストラ (江田)",
+      "canonical": "シニストラ (江田)"
+    },
+    {
+      "alias": "シュート・ザ・ムーン",
+      "canonical": "シュート・ザ・ムーン (フエタキシ)"
+    },
+    {
+      "alias": "シュート・ザ・ムーン (フエタキシ)",
+      "canonical": "シュート・ザ・ムーン (フエタキシ)"
+    },
+    {
+      "alias": "シロノマヒロ",
+      "canonical": "シロノマヒロ"
+    },
+    {
+      "alias": "ジェイザルゴ",
+      "canonical": "ジェイザルゴ"
+    },
+    {
+      "alias": "ジャッキー",
+      "canonical": "ジャッキー"
+    },
+    {
+      "alias": "ジャックとニコルソン",
+      "canonical": "ジャックとニコルソン (のりパチ)"
+    },
+    {
+      "alias": "ジャックとニコルソン (のりパチ)",
+      "canonical": "ジャックとニコルソン (のりパチ)"
+    },
+    {
+      "alias": "ジョールボイント",
+      "canonical": "ジョールボイント"
+    },
+    {
+      "alias": "ジロウ",
+      "canonical": "ジロウ"
+    },
+    {
+      "alias": "スタジオBIG-X",
+      "canonical": "スタジオBIG-X (ありのひろし)"
+    },
+    {
+      "alias": "スタジオBIG-X (ありのひろし)",
+      "canonical": "スタジオBIG-X (ありのひろし)"
+    },
+    {
+      "alias": "スタジオみずよーかん",
+      "canonical": "スタジオみずよーかん (東戸塚らいすた)"
+    },
+    {
+      "alias": "スタジオみずよーかん (東戸塚らいすた)",
+      "canonical": "スタジオみずよーかん (東戸塚らいすた)"
+    },
+    {
+      "alias": "スタジオ・ダイヤ",
+      "canonical": "スタジオ・ダイヤ (眠井ねず、ちねつ)"
+    },
+    {
+      "alias": "スタジオ・ダイヤ (眠井ねず、ちねつ)",
+      "canonical": "スタジオ・ダイヤ (眠井ねず、ちねつ)"
+    },
+    {
+      "alias": "スタン☆ゴイゴビッチ",
+      "canonical": "スタン☆ゴイゴビッチ"
+    },
+    {
+      "alias": "スポンジヘッド",
+      "canonical": "スポンジヘッド (だるぐゎ)"
+    },
+    {
+      "alias": "スポンジヘッド (だるぐゎ)",
+      "canonical": "スポンジヘッド (だるぐゎ)"
+    },
+    {
+      "alias": "スライスわかめ",
+      "canonical": "スライスわかめ"
+    },
+    {
+      "alias": "スルメニウム",
+      "canonical": "スルメニウム (谷口大介)"
+    },
+    {
+      "alias": "スルメニウム (谷口大介)",
+      "canonical": "スルメニウム (谷口大介)"
+    },
+    {
+      "alias": "スーパーイチゴチャン",
+      "canonical": "スーパーイチゴチャン (みさおか)"
+    },
+    {
+      "alias": "スーパーイチゴチャン (みさおか)",
+      "canonical": "スーパーイチゴチャン (みさおか)"
+    },
+    {
+      "alias": "ズルムケ太郎",
+      "canonical": "ズルムケ太郎"
+    },
+    {
+      "alias": "セミノハヅキ",
+      "canonical": "セミノハヅキ"
+    },
+    {
+      "alias": "ゼツレッドゾーン",
+      "canonical": "ゼツレッドゾーン (ゼツレッド)"
+    },
+    {
+      "alias": "ゼツレッドゾーン (ゼツレッド)",
+      "canonical": "ゼツレッドゾーン (ゼツレッド)"
+    },
+    {
+      "alias": "ソラ",
+      "canonical": "ソラ"
+    },
+    {
+      "alias": "タカスギコウ",
+      "canonical": "タカスギコウ"
+    },
+    {
+      "alias": "タケイツカサ",
+      "canonical": "タケイツカサ"
+    },
+    {
+      "alias": "タツノコノコノリ",
+      "canonical": "タツノコノコノリ"
+    },
+    {
+      "alias": "チョコロ",
+      "canonical": "チョコロ"
+    },
+    {
+      "alias": "チンパン部",
+      "canonical": "チンパン部 (チンパン)"
+    },
+    {
+      "alias": "チンパン部 (チンパン)",
+      "canonical": "チンパン部 (チンパン)"
+    },
+    {
+      "alias": "ティッシュ箱",
+      "canonical": "ティッシュ箱"
+    },
+    {
+      "alias": "テクニシャン",
+      "canonical": "テクニシャン"
+    },
+    {
+      "alias": "デカマツ",
+      "canonical": "デカマツ"
+    },
+    {
+      "alias": "トウケツ斜面",
+      "canonical": "トウケツ斜面 (トウケツ)"
+    },
+    {
+      "alias": "トウケツ斜面 (トウケツ)",
+      "canonical": "トウケツ斜面 (トウケツ)"
+    },
+    {
+      "alias": "トランポリンプリン",
+      "canonical": "トランポリンプリン (マッパニナッタ)"
+    },
+    {
+      "alias": "トランポリンプリン (マッパニナッタ)",
+      "canonical": "トランポリンプリン (マッパニナッタ)"
+    },
+    {
+      "alias": "ドライアス一世",
+      "canonical": "ドライアス一世"
+    },
+    {
+      "alias": "ドラムス",
+      "canonical": "ドラムス"
+    },
+    {
+      "alias": "ドラムス元老院",
+      "canonical": "ドラムス元老院 (ドラムス、Dramus)"
+    },
+    {
+      "alias": "ドラムス元老院 (ドラムス、Dramus)",
+      "canonical": "ドラムス元老院 (ドラムス、Dramus)"
+    },
+    {
+      "alias": "ドリチン工房",
+      "canonical": "ドリチン工房"
+    },
+    {
+      "alias": "ニタ研",
+      "canonical": "ニタ研 (仙道八)"
+    },
+    {
+      "alias": "ニタ研 (仙道八)",
+      "canonical": "ニタ研 (仙道八)"
+    },
+    {
+      "alias": "ヌレンヌレン",
+      "canonical": "ヌレンヌレン"
+    },
+    {
+      "alias": "ネトラレの民",
+      "canonical": "ネトラレの民"
+    },
+    {
+      "alias": "ハチ公",
+      "canonical": "ハチ公"
+    },
+    {
+      "alias": "ハルサワ",
+      "canonical": "ハルサワ"
+    },
+    {
+      "alias": "バッドエンドドリーマー",
+      "canonical": "バッドエンドドリーマー"
+    },
+    {
+      "alias": "パスタ屋",
+      "canonical": "パスタ屋"
+    },
+    {
+      "alias": "ヒレカツ",
+      "canonical": "ヒレカツ"
+    },
+    {
+      "alias": "ビッチ☆ゴイゴスター",
+      "canonical": "ビッチ☆ゴイゴスター"
+    },
+    {
+      "alias": "ピアニッシモ",
+      "canonical": "ピアニッシモ (ピジャ)"
+    },
+    {
+      "alias": "ピアニッシモ (ピジャ)",
+      "canonical": "ピアニッシモ (ピジャ)"
+    },
+    {
+      "alias": "ピンクジャーニー",
+      "canonical": "ピンクジャーニー"
+    },
+    {
+      "alias": "フェチ男",
+      "canonical": "フェチ男"
+    },
+    {
+      "alias": "フジノエ本舗",
+      "canonical": "フジノエ本舗 (フジノエ13B)"
+    },
+    {
+      "alias": "フジノエ本舗 (フジノエ13B)",
+      "canonical": "フジノエ本舗 (フジノエ13B)"
+    },
+    {
+      "alias": "フライマイ",
+      "canonical": "フライマイ"
+    },
+    {
+      "alias": "フリーハンド魂",
+      "canonical": "フリーハンド魂"
+    },
+    {
+      "alias": "プルポアゾン",
+      "canonical": "プルポアゾン"
+    },
+    {
+      "alias": "プロトホテル",
+      "canonical": "プロトホテル"
+    },
+    {
+      "alias": "ペニイレ",
+      "canonical": "ペニイレ"
+    },
+    {
+      "alias": "ペンタクル",
+      "canonical": "ペンタクル (しみぱん)"
+    },
+    {
+      "alias": "ペンタクル (しみぱん)",
+      "canonical": "ペンタクル (しみぱん)"
+    },
+    {
+      "alias": "ホテル試金石",
+      "canonical": "ホテル試金石 (プロトホテル)"
+    },
+    {
+      "alias": "ホテル試金石 (プロトホテル)",
+      "canonical": "ホテル試金石 (プロトホテル)"
+    },
+    {
+      "alias": "ホワイティッシュ・ブラッカー",
+      "canonical": "ホワイティッシュ・ブラッカー (ANDO人)"
+    },
+    {
+      "alias": "ホワイティッシュ・ブラッカー (ANDO人)",
+      "canonical": "ホワイティッシュ・ブラッカー (ANDO人)"
+    },
+    {
+      "alias": "ポン貴花田",
+      "canonical": "ポン貴花田"
+    },
+    {
+      "alias": "マグロ☆フィクション",
+      "canonical": "マグロ☆フィクション (まぐろ帝國)"
+    },
+    {
+      "alias": "マグロ☆フィクション (まぐろ帝國)",
+      "canonical": "マグロ☆フィクション (まぐろ帝國)"
+    },
+    {
+      "alias": "マッパなまった",
+      "canonical": "マッパなまった (マッパニナッタ)"
+    },
+    {
+      "alias": "マッパなまった (マッパニナッタ)",
+      "canonical": "マッパなまった (マッパニナッタ)"
+    },
+    {
+      "alias": "マンガード",
+      "canonical": "マンガード (トッポギ)"
+    },
+    {
+      "alias": "マンガード (トッポギ)",
+      "canonical": "マンガード (トッポギ)"
+    },
+    {
+      "alias": "ミツミツにく",
+      "canonical": "ミツミツにく (ひきとぐ)"
+    },
+    {
+      "alias": "ミツミツにく (ひきとぐ)",
+      "canonical": "ミツミツにく (ひきとぐ)"
+    },
+    {
+      "alias": "ミナトイトヤ",
+      "canonical": "ミナトイトヤ"
+    },
+    {
+      "alias": "ミルフ書房",
+      "canonical": "ミルフ書房"
+    },
+    {
+      "alias": "モキュメンタル",
+      "canonical": "モキュメンタル (Coela Network)"
+    },
+    {
+      "alias": "モキュメンタル (Coela Network)",
+      "canonical": "モキュメンタル (Coela Network)"
+    },
+    {
+      "alias": "モクゾウザブトン",
+      "canonical": "モクゾウザブトン (杢臓)"
+    },
+    {
+      "alias": "モクゾウザブトン (杢臓)",
+      "canonical": "モクゾウザブトン (杢臓)"
+    },
+    {
+      "alias": "ユーキ菜園",
+      "canonical": "ユーキ菜園 (かーます)"
+    },
+    {
+      "alias": "ユーキ菜園 (かーます)",
+      "canonical": "ユーキ菜園 (かーます)"
+    },
+    {
+      "alias": "ラット",
+      "canonical": "ラット"
+    },
+    {
+      "alias": "リファイア",
+      "canonical": "リファイア (辰波要徳)"
+    },
+    {
+      "alias": "リファイア (辰波要徳)",
+      "canonical": "リファイア (辰波要徳)"
+    },
+    {
+      "alias": "リリックボックス",
+      "canonical": "リリックボックス (れーさー)"
+    },
+    {
+      "alias": "リリックボックス (れーさー)",
+      "canonical": "リリックボックス (れーさー)"
+    },
+    {
+      "alias": "リンゴヤ",
+      "canonical": "リンゴヤ (あるぷ)"
+    },
+    {
+      "alias": "リンゴヤ (あるぷ)",
+      "canonical": "リンゴヤ (あるぷ)"
+    },
+    {
+      "alias": "リンスン",
+      "canonical": "リンスン"
+    },
+    {
+      "alias": "ルミルカス",
+      "canonical": "ルミルカス (同人昔話)"
+    },
+    {
+      "alias": "ルミルカス (同人昔話)",
+      "canonical": "ルミルカス (同人昔話)"
+    },
+    {
+      "alias": "レイドソックス",
+      "canonical": "レイドソックス"
+    },
+    {
+      "alias": "レッド松",
+      "canonical": "レッド松"
+    },
+    {
+      "alias": "ロケットモンキー",
+      "canonical": "ロケットモンキー"
+    },
+    {
+      "alias": "ロマちん",
+      "canonical": "ロマちん"
+    },
+    {
+      "alias": "七陽",
+      "canonical": "七陽"
+    },
+    {
+      "alias": "三乳亭 しん太",
+      "canonical": "三乳亭 しん太"
+    },
+    {
+      "alias": "三乳亭しん太",
+      "canonical": "三乳亭しん太"
+    },
+    {
+      "alias": "三崎",
+      "canonical": "三崎 (gonza、じょろり、悪天候)"
+    },
+    {
+      "alias": "三崎 (gonza)",
+      "canonical": "三崎 (gonza、じょろり、悪天候)"
+    },
+    {
+      "alias": "三崎 (じょろり)",
+      "canonical": "三崎 (gonza、じょろり、悪天候)"
+    },
+    {
+      "alias": "三崎 (悪天候)",
+      "canonical": "三崎 (gonza、じょろり、悪天候)"
+    },
+    {
+      "alias": "三日月シャイン",
+      "canonical": "三日月シャイン"
+    },
+    {
+      "alias": "三毛蔵亭",
+      "canonical": "三毛蔵亭"
+    },
+    {
+      "alias": "三糸シド",
+      "canonical": "三糸シド"
+    },
+    {
+      "alias": "下級武士",
+      "canonical": "下級武士"
+    },
+    {
+      "alias": "世羅吉。",
+      "canonical": "世羅吉。"
+    },
+    {
+      "alias": "中山周",
+      "canonical": "中山周"
+    },
+    {
+      "alias": "久遠",
+      "canonical": "久遠"
+    },
+    {
+      "alias": "亀山コーラ",
+      "canonical": "亀山コーラ"
+    },
+    {
+      "alias": "亀次郎屋さん",
+      "canonical": "亀次郎屋さん (かめたろ)"
+    },
+    {
+      "alias": "亀次郎屋さん (かめたろ)",
+      "canonical": "亀次郎屋さん (かめたろ)"
+    },
+    {
+      "alias": "二峰跨人",
+      "canonical": "二峰跨人"
+    },
+    {
+      "alias": "仮野化粧品",
+      "canonical": "仮野化粧品 (仮野テル)"
+    },
+    {
+      "alias": "仮野化粧品 (仮野テル)",
+      "canonical": "仮野化粧品 (仮野テル)"
+    },
+    {
+      "alias": "佐倉シイナ",
+      "canonical": "佐倉シイナ"
+    },
+    {
+      "alias": "信じろや",
+      "canonical": "信じろや (信じろ)"
+    },
+    {
+      "alias": "信じろや (信じろ)",
+      "canonical": "信じろや (信じろ)"
+    },
+    {
+      "alias": "傾世遊庵",
+      "canonical": "傾世遊庵 (いつきけいせい)"
+    },
+    {
+      "alias": "傾世遊庵 (いつきけいせい)",
+      "canonical": "傾世遊庵 (いつきけいせい)"
+    },
+    {
+      "alias": "全彩乱涂机上色",
+      "canonical": "全彩乱涂机上色"
+    },
+    {
+      "alias": "全自動下ネタ製造マシーン",
+      "canonical": "全自動下ネタ製造マシーン (ちねつ)"
+    },
+    {
+      "alias": "全自動下ネタ製造マシーン (ちねつ)",
+      "canonical": "全自動下ネタ製造マシーン (ちねつ)"
+    },
+    {
+      "alias": "円方透圏",
+      "canonical": "円方透圏 (地獄のにゃんこ)"
+    },
+    {
+      "alias": "円方透圏 (地獄のにゃんこ)",
+      "canonical": "円方透圏 (地獄のにゃんこ)"
+    },
+    {
+      "alias": "凹楽座",
+      "canonical": "凹楽座"
+    },
+    {
+      "alias": "割り箸効果",
+      "canonical": "割り箸効果"
+    },
+    {
+      "alias": "力こそパワー",
+      "canonical": "力こそパワー (ぱわー100%)"
+    },
+    {
+      "alias": "力こそパワー (ぱわー100%)",
+      "canonical": "力こそパワー (ぱわー100%)"
+    },
+    {
+      "alias": "北極ホタル",
+      "canonical": "北極ホタル"
+    },
+    {
+      "alias": "十時企画",
+      "canonical": "十時企画"
+    },
+    {
+      "alias": "南田U助",
+      "canonical": "南田U助"
+    },
+    {
+      "alias": "厚木で5時",
+      "canonical": "厚木で5時 (みうらっは)"
+    },
+    {
+      "alias": "厚木で5時 (みうらっは)",
+      "canonical": "厚木で5時 (みうらっは)"
+    },
+    {
+      "alias": "叙火",
+      "canonical": "叙火"
+    },
+    {
+      "alias": "和田マウンテン",
+      "canonical": "和田マウンテン (「タカシ」)"
+    },
+    {
+      "alias": "和田マウンテン (「タカシ」)",
+      "canonical": "和田マウンテン (「タカシ」)"
+    },
+    {
+      "alias": "唄飛鳥",
+      "canonical": "唄飛鳥"
+    },
+    {
+      "alias": "唐栗コロッケ",
+      "canonical": "唐栗コロッケ"
+    },
+    {
+      "alias": "嘿嘿来啦",
+      "canonical": "嘿嘿来啦"
+    },
+    {
+      "alias": "四畳半書房",
+      "canonical": "四畳半書房"
+    },
+    {
+      "alias": "回転ソムリエ",
+      "canonical": "回転ソムリエ (13.)"
+    },
+    {
+      "alias": "回転ソムリエ (13.)",
+      "canonical": "回転ソムリエ (13.)"
+    },
+    {
+      "alias": "地獄のにゃんこ",
+      "canonical": "地獄のにゃんこ"
+    },
+    {
+      "alias": "堀博昭",
+      "canonical": "堀博昭"
+    },
+    {
+      "alias": "境外天元",
+      "canonical": "境外天元 (桃吹リオ)"
+    },
+    {
+      "alias": "境外天元 (桃吹リオ)",
+      "canonical": "境外天元 (桃吹リオ)"
+    },
+    {
+      "alias": "壺ぬま",
+      "canonical": "壺ぬま"
+    },
+    {
+      "alias": "変態モナリザ",
+      "canonical": "変態モナリザ (モナリザ)"
+    },
+    {
+      "alias": "変態モナリザ (モナリザ)",
+      "canonical": "変態モナリザ (モナリザ)"
+    },
+    {
+      "alias": "夏のおやつ",
+      "canonical": "夏のおやつ"
+    },
+    {
+      "alias": "夏庵",
+      "canonical": "夏庵"
+    },
+    {
+      "alias": "夏目ベンケイ",
+      "canonical": "夏目ベンケイ"
+    },
+    {
+      "alias": "多摩豪",
+      "canonical": "多摩豪"
+    },
+    {
+      "alias": "大きな器",
+      "canonical": "大きな器 (新井大器)"
+    },
+    {
+      "alias": "大きな器 (新井大器)",
+      "canonical": "大きな器 (新井大器)"
+    },
+    {
+      "alias": "大丈部",
+      "canonical": "大丈部 (昼夜制おっけー)"
+    },
+    {
+      "alias": "大丈部 (昼夜制おっけー)",
+      "canonical": "大丈部 (昼夜制おっけー)"
+    },
+    {
+      "alias": "大人の寓話",
+      "canonical": "大人の寓話 (山田太郎(仮名))"
+    },
+    {
+      "alias": "大人の寓話 (山田太郎(仮名))",
+      "canonical": "大人の寓話 (山田太郎(仮名))"
+    },
+    {
+      "alias": "大嶋亮",
+      "canonical": "大嶋亮"
+    },
+    {
+      "alias": "大正ロマネスク",
+      "canonical": "大正ロマネスク (遠野すいか)"
+    },
+    {
+      "alias": "大正ロマネスク (遠野すいか)",
+      "canonical": "大正ロマネスク (遠野すいか)"
+    },
+    {
+      "alias": "大焔",
+      "canonical": "大焔"
+    },
+    {
+      "alias": "天竺浪人",
+      "canonical": "天竺浪人"
+    },
+    {
+      "alias": "姫屋",
+      "canonical": "姫屋 (阿部いのり)"
+    },
+    {
+      "alias": "姫屋 (阿部いのり)",
+      "canonical": "姫屋 (阿部いのり)"
+    },
+    {
+      "alias": "孔心 & 路过的金太阳",
+      "canonical": "孔心 & 路过的金太阳"
+    },
+    {
+      "alias": "安堂流",
+      "canonical": "安堂流 (流れもの)"
+    },
+    {
+      "alias": "安堂流 (流れもの)",
+      "canonical": "安堂流 (流れもの)"
+    },
+    {
+      "alias": "小松菜サラダ",
+      "canonical": "小松菜サラダ"
+    },
+    {
+      "alias": "尚たかみ",
+      "canonical": "尚たかみ"
+    },
+    {
+      "alias": "山文京伝",
+      "canonical": "山文京伝"
+    },
+    {
+      "alias": "山田シグ魔",
+      "canonical": "山田シグ魔"
+    },
+    {
+      "alias": "山雲",
+      "canonical": "山雲"
+    },
+    {
+      "alias": "岩崎ユウキ",
+      "canonical": "岩崎ユウキ"
+    },
+    {
+      "alias": "巨困汉化组",
+      "canonical": "巨困汉化组"
+    },
+    {
+      "alias": "巻貝一ヶ",
+      "canonical": "巻貝一ヶ"
+    },
+    {
+      "alias": "平野武士",
+      "canonical": "平野武士"
+    },
+    {
+      "alias": "年上おねーさん天国",
+      "canonical": "年上おねーさん天国 (星坂網、杉友カヅヒロ)"
+    },
+    {
+      "alias": "年上おねーさん天国 (星坂網)",
+      "canonical": "年上おねーさん天国 (星坂網、杉友カヅヒロ)"
+    },
+    {
+      "alias": "年上おねーさん天国 (杉友カヅヒロ)",
+      "canonical": "年上おねーさん天国 (星坂網、杉友カヅヒロ)"
+    },
+    {
+      "alias": "弐城 宇井",
+      "canonical": "弐城 宇井"
+    },
+    {
+      "alias": "弐城宇井",
+      "canonical": "弐城宇井"
+    },
+    {
+      "alias": "御姉狂",
+      "canonical": "御姉狂 (ML)"
+    },
+    {
+      "alias": "御姉狂 (ML)",
+      "canonical": "御姉狂 (ML)"
+    },
+    {
+      "alias": "御手洗佑樹",
+      "canonical": "御手洗佑樹"
+    },
+    {
+      "alias": "快楽アムネジア",
+      "canonical": "快楽アムネジア (キヌオ)"
+    },
+    {
+      "alias": "快楽アムネジア (キヌオ)",
+      "canonical": "快楽アムネジア (キヌオ)"
+    },
+    {
+      "alias": "愛国者",
+      "canonical": "愛国者 (アゴビッチ姉さん)"
+    },
+    {
+      "alias": "愛国者 (アゴビッチ姉さん)",
+      "canonical": "愛国者 (アゴビッチ姉さん)"
+    },
+    {
+      "alias": "憑依の刻",
+      "canonical": "憑依の刻"
+    },
+    {
+      "alias": "成島ゴドー",
+      "canonical": "成島ゴドー"
+    },
+    {
+      "alias": "拠点兵長",
+      "canonical": "拠点兵長 (祝 たけし)"
+    },
+    {
+      "alias": "拠点兵長 (祝 たけし)",
+      "canonical": "拠点兵長 (祝 たけし)"
+    },
+    {
+      "alias": "新井大器",
+      "canonical": "新井大器"
+    },
+    {
+      "alias": "旧型",
+      "canonical": "旧型"
+    },
+    {
+      "alias": "星間どらいぶ",
+      "canonical": "星間どらいぶ"
+    },
+    {
+      "alias": "有機化合物",
+      "canonical": "有機化合物"
+    },
+    {
+      "alias": "朝仁寝ルノ",
+      "canonical": "朝仁寝ルノ (ルノン)"
+    },
+    {
+      "alias": "朝仁寝ルノ (ルノン)",
+      "canonical": "朝仁寝ルノ (ルノン)"
+    },
+    {
+      "alias": "朝峰テル",
+      "canonical": "朝峰テル"
+    },
+    {
+      "alias": "木静謙二",
+      "canonical": "木静謙二"
+    },
+    {
+      "alias": "杉友カヅヒロ",
+      "canonical": "杉友カヅヒロ"
+    },
+    {
+      "alias": "村の生き残り",
+      "canonical": "村の生き残り"
+    },
+    {
+      "alias": "東京群青",
+      "canonical": "東京群青"
+    },
+    {
+      "alias": "東京電気スタジオ",
+      "canonical": "東京電気スタジオ (あずま涼)"
+    },
+    {
+      "alias": "東京電気スタジオ (あずま涼)",
+      "canonical": "東京電気スタジオ (あずま涼)"
+    },
+    {
+      "alias": "東雲龍",
+      "canonical": "東雲龍"
+    },
+    {
+      "alias": "松本痙",
+      "canonical": "松本痙"
+    },
+    {
+      "alias": "松沢夢丹",
+      "canonical": "松沢夢丹"
+    },
+    {
+      "alias": "桃之助",
+      "canonical": "桃之助"
+    },
+    {
+      "alias": "椎架ゆの",
+      "canonical": "椎架ゆの"
+    },
+    {
+      "alias": "横山ミチル",
+      "canonical": "横山ミチル"
+    },
+    {
+      "alias": "歌麿",
+      "canonical": "歌麿"
+    },
+    {
+      "alias": "武田あらのぶ",
+      "canonical": "武田あらのぶ"
+    },
+    {
+      "alias": "武田弘光",
+      "canonical": "武田弘光"
+    },
+    {
+      "alias": "歪なサークル",
+      "canonical": "歪なサークル (歪すぎる)"
+    },
+    {
+      "alias": "歪なサークル (歪すぎる)",
+      "canonical": "歪なサークル (歪すぎる)"
+    },
+    {
+      "alias": "水無月三日",
+      "canonical": "水無月三日"
+    },
+    {
+      "alias": "水蓮の宿",
+      "canonical": "水蓮の宿 (浅川)"
+    },
+    {
+      "alias": "水蓮の宿 (浅川)",
+      "canonical": "水蓮の宿 (浅川)"
+    },
+    {
+      "alias": "汁まみれ定食",
+      "canonical": "汁まみれ定食 (汁助)"
+    },
+    {
+      "alias": "汁まみれ定食 (汁助)",
+      "canonical": "汁まみれ定食 (汁助)"
+    },
+    {
+      "alias": "汚電せんせい",
+      "canonical": "汚電せんせい"
+    },
+    {
+      "alias": "江戸しげズ",
+      "canonical": "江戸しげズ"
+    },
+    {
+      "alias": "江戸川工房",
+      "canonical": "江戸川工房"
+    },
+    {
+      "alias": "池田又心",
+      "canonical": "池田又心"
+    },
+    {
+      "alias": "泉たいち",
+      "canonical": "泉たいち"
+    },
+    {
+      "alias": "流れもの",
+      "canonical": "流れもの (安堂流)"
+    },
+    {
+      "alias": "流れもの (安堂流)",
+      "canonical": "流れもの (安堂流)"
+    },
+    {
+      "alias": "流一本",
+      "canonical": "流一本"
+    },
+    {
+      "alias": "浅ひるゆう",
+      "canonical": "浅ひるゆう"
+    },
+    {
+      "alias": "浅川",
+      "canonical": "浅川"
+    },
+    {
+      "alias": "浪花道またたび",
+      "canonical": "浪花道またたび"
+    },
+    {
+      "alias": "深田拓士",
+      "canonical": "深田拓士"
+    },
+    {
+      "alias": "満珍楼",
+      "canonical": "満珍楼 (COSiNE、仲宗根灰児、ひとこもる)"
+    },
+    {
+      "alias": "満珍楼 (COSiNE、仲宗根灰児、ひとこもる)",
+      "canonical": "満珍楼 (COSiNE、仲宗根灰児、ひとこもる)"
+    },
+    {
+      "alias": "激辛ナポリタン党",
+      "canonical": "激辛ナポリタン党 (ナポリタン)"
+    },
+    {
+      "alias": "激辛ナポリタン党 (ナポリタン)",
+      "canonical": "激辛ナポリタン党 (ナポリタン)"
+    },
+    {
+      "alias": "瀬奈陽太郎",
+      "canonical": "瀬奈陽太郎"
+    },
+    {
+      "alias": "灯色の研究室",
+      "canonical": "灯色の研究室 (灯問)"
+    },
+    {
+      "alias": "灯色の研究室 (灯問)",
+      "canonical": "灯色の研究室 (灯問)"
+    },
+    {
+      "alias": "点点滴滴",
+      "canonical": "点点滴滴"
+    },
+    {
+      "alias": "無色ムホ",
+      "canonical": "無色ムホ"
+    },
+    {
+      "alias": "煮卵御膳",
+      "canonical": "煮卵御膳 (にえたまご)"
+    },
+    {
+      "alias": "煮卵御膳 (にえたまご)",
+      "canonical": "煮卵御膳 (にえたまご)"
+    },
+    {
+      "alias": "爆π堂",
+      "canonical": "爆π堂 (口VE)"
+    },
+    {
+      "alias": "爆π堂 (口VE)",
+      "canonical": "爆π堂 (口VE)"
+    },
+    {
+      "alias": "牧村あかり",
+      "canonical": "牧村あかり"
+    },
+    {
+      "alias": "狐近寺本舗",
+      "canonical": "狐近寺本舗"
+    },
+    {
+      "alias": "狼亮輔",
+      "canonical": "狼亮輔"
+    },
+    {
+      "alias": "猫八営業部",
+      "canonical": "猫八営業部 (猫サム雷)"
+    },
+    {
+      "alias": "猫八営業部 (猫サム雷)",
+      "canonical": "猫八営業部 (猫サム雷)"
+    },
+    {
+      "alias": "琥珀亭",
+      "canonical": "琥珀亭 (堺はまち)"
+    },
+    {
+      "alias": "琥珀亭 (堺はまち)",
+      "canonical": "琥珀亭 (堺はまち)"
+    },
+    {
+      "alias": "白狐",
+      "canonical": "白狐 (銀兎)"
+    },
+    {
+      "alias": "白狐 (銀兎)",
+      "canonical": "白狐 (銀兎)"
+    },
+    {
+      "alias": "白猫屋",
+      "canonical": "白猫屋"
+    },
+    {
+      "alias": "白石なぎさ",
+      "canonical": "白石なぎさ"
+    },
+    {
+      "alias": "白蛟会",
+      "canonical": "白蛟会 (白瑞みずち)"
+    },
+    {
+      "alias": "白蛟会 (白瑞みずち)",
+      "canonical": "白蛟会 (白瑞みずち)"
+    },
+    {
+      "alias": "眞嶋堂",
+      "canonical": "眞嶋堂 (まとう)"
+    },
+    {
+      "alias": "眞嶋堂 (まとう)",
+      "canonical": "眞嶋堂 (まとう)"
+    },
+    {
+      "alias": "砂川多良",
+      "canonical": "砂川多良"
+    },
+    {
+      "alias": "砂漠×少女",
+      "canonical": "砂漠×少女 (ちーぼう)"
+    },
+    {
+      "alias": "砂漠×少女 (ちーぼう)",
+      "canonical": "砂漠×少女 (ちーぼう)"
+    },
+    {
+      "alias": "碧井理玖",
+      "canonical": "碧井理玖"
+    },
+    {
+      "alias": "稲荷ばん茶",
+      "canonical": "稲荷ばん茶"
+    },
+    {
+      "alias": "窪リオンの部屋",
+      "canonical": "窪リオンの部屋 (窪リオン)"
+    },
+    {
+      "alias": "窪リオンの部屋 (窪リオン)",
+      "canonical": "窪リオンの部屋 (窪リオン)"
+    },
+    {
+      "alias": "第壱ユタカ荘",
+      "canonical": "第壱ユタカ荘 (築)"
+    },
+    {
+      "alias": "第壱ユタカ荘 (築)",
+      "canonical": "第壱ユタカ荘 (築)"
+    },
+    {
+      "alias": "糖質過多ぱると",
+      "canonical": "糖質過多ぱると (只野めざし)"
+    },
+    {
+      "alias": "糖質過多ぱると (只野めざし)",
+      "canonical": "糖質過多ぱると (只野めざし)"
+    },
+    {
+      "alias": "紫おん",
+      "canonical": "紫おん"
+    },
+    {
+      "alias": "終焉",
+      "canonical": "終焉"
+    },
+    {
+      "alias": "繁雪音目",
+      "canonical": "繁雪音目"
+    },
+    {
+      "alias": "聖性屋",
+      "canonical": "聖性屋 (聖シロー)"
+    },
+    {
+      "alias": "聖性屋 (聖シロー)",
+      "canonical": "聖性屋 (聖シロー)"
+    },
+    {
+      "alias": "胡桃もか",
+      "canonical": "胡桃もか"
+    },
+    {
+      "alias": "舞原マツゲ",
+      "canonical": "舞原マツゲ"
+    },
+    {
+      "alias": "舞影",
+      "canonical": "舞影 (美影)"
+    },
+    {
+      "alias": "舞影 (美影)",
+      "canonical": "舞影 (美影)"
+    },
+    {
+      "alias": "船堀斉晃",
+      "canonical": "船堀斉晃"
+    },
+    {
+      "alias": "艶々",
+      "canonical": "艶々"
+    },
+    {
+      "alias": "艶摩",
+      "canonical": "艶摩"
+    },
+    {
+      "alias": "花森バンビ",
+      "canonical": "花森バンビ"
+    },
+    {
+      "alias": "茜しゅうへい",
+      "canonical": "茜しゅうへい"
+    },
+    {
+      "alias": "草津てるにょ",
+      "canonical": "草津てるにょ"
+    },
+    {
+      "alias": "菊一もんじ",
+      "canonical": "菊一もんじ"
+    },
+    {
+      "alias": "華フック",
+      "canonical": "華フック"
+    },
+    {
+      "alias": "葛籠くずかご",
+      "canonical": "葛籠くずかご"
+    },
+    {
+      "alias": "蒼山哲",
+      "canonical": "蒼山哲"
+    },
+    {
+      "alias": "蒼沼シズマ",
+      "canonical": "蒼沼シズマ"
+    },
+    {
+      "alias": "蕎麦部",
+      "canonical": "蕎麦部 (らっそん)"
+    },
+    {
+      "alias": "蕎麦部 (らっそん)",
+      "canonical": "蕎麦部 (らっそん)"
+    },
+    {
+      "alias": "藤崎チロ",
+      "canonical": "藤崎チロ"
+    },
+    {
+      "alias": "虹色ぐいん亭",
+      "canonical": "虹色ぐいん亭 (虹色ぐいん)"
+    },
+    {
+      "alias": "虹色ぐいん亭 (虹色ぐいん)",
+      "canonical": "虹色ぐいん亭 (虹色ぐいん)"
+    },
+    {
+      "alias": "血まみれ屋敷",
+      "canonical": "血まみれ屋敷 (がちょん次郎)"
+    },
+    {
+      "alias": "血まみれ屋敷 (がちょん次郎)",
+      "canonical": "血まみれ屋敷 (がちょん次郎)"
+    },
+    {
+      "alias": "裏方本舗",
+      "canonical": "裏方本舗 (SINK)"
+    },
+    {
+      "alias": "裏方本舗 (SINK)",
+      "canonical": "裏方本舗 (SINK)"
+    },
+    {
+      "alias": "裏飯屋",
+      "canonical": "裏飯屋 (抹茶ねじ)"
+    },
+    {
+      "alias": "裏飯屋 (抹茶ねじ)",
+      "canonical": "裏飯屋 (抹茶ねじ)"
+    },
+    {
+      "alias": "贝尔西行寺个人汉化",
+      "canonical": "贝尔西行寺个人汉化"
+    },
+    {
+      "alias": "赤セイリュウ",
+      "canonical": "赤セイリュウ"
+    },
+    {
+      "alias": "越山弱衰",
+      "canonical": "越山弱衰"
+    },
+    {
+      "alias": "跳馬遊鹿",
+      "canonical": "跳馬遊鹿"
+    },
+    {
+      "alias": "逆又練物",
+      "canonical": "逆又練物 (盈、一水社)"
+    },
+    {
+      "alias": "逆又練物 (盈、一水社)",
+      "canonical": "逆又練物 (盈、一水社)"
+    },
+    {
+      "alias": "金珠狼",
+      "canonical": "金珠狼"
+    },
+    {
+      "alias": "銀しお本舗",
+      "canonical": "銀しお本舗 (銀塩)"
+    },
+    {
+      "alias": "銀しお本舗 (銀塩)",
+      "canonical": "銀しお本舗 (銀塩)"
+    },
+    {
+      "alias": "銀エイジ",
+      "canonical": "銀エイジ"
+    },
+    {
+      "alias": "銀兎",
+      "canonical": "銀兎"
+    },
+    {
+      "alias": "長谷円",
+      "canonical": "長谷円"
+    },
+    {
+      "alias": "関西オレンジ",
+      "canonical": "関西オレンジ (荒井啓)"
+    },
+    {
+      "alias": "関西オレンジ (荒井啓)",
+      "canonical": "関西オレンジ (荒井啓)"
+    },
+    {
+      "alias": "闇に蠢く",
+      "canonical": "闇に蠢く (どくろさん)"
+    },
+    {
+      "alias": "闇に蠢く (どくろさん)",
+      "canonical": "闇に蠢く (どくろさん)"
+    },
+    {
+      "alias": "陰謀の帝国",
+      "canonical": "陰謀の帝国 (印度カリー)"
+    },
+    {
+      "alias": "陰謀の帝国 (印度カリー)",
+      "canonical": "陰謀の帝国 (印度カリー)"
+    },
+    {
+      "alias": "陶惹好",
+      "canonical": "陶惹好 (モウじゃ)"
+    },
+    {
+      "alias": "陶惹好 (モウじゃ)",
+      "canonical": "陶惹好 (モウじゃ)"
+    },
+    {
+      "alias": "集団暴力",
+      "canonical": "集団暴力 (むらさき朱)"
+    },
+    {
+      "alias": "集団暴力 (むらさき朱)",
+      "canonical": "集団暴力 (むらさき朱)"
+    },
+    {
+      "alias": "雨傘日傘",
+      "canonical": "雨傘日傘"
+    },
+    {
+      "alias": "雪陽炎",
+      "canonical": "雪陽炎 (KANZUME)"
+    },
+    {
+      "alias": "雪陽炎 (KANZUME)",
+      "canonical": "雪陽炎 (KANZUME)"
+    },
+    {
+      "alias": "雲丹ピアノ楽団",
+      "canonical": "雲丹ピアノ楽団 (雲丹ピアノ)"
+    },
+    {
+      "alias": "雲丹ピアノ楽団 (雲丹ピアノ)",
+      "canonical": "雲丹ピアノ楽団 (雲丹ピアノ)"
+    },
+    {
+      "alias": "零華",
+      "canonical": "零華"
+    },
+    {
+      "alias": "青豆腐",
+      "canonical": "青豆腐 (ねろましん)"
+    },
+    {
+      "alias": "青豆腐 (ねろましん)",
+      "canonical": "青豆腐 (ねろましん)"
+    },
+    {
+      "alias": "青鸾殇",
+      "canonical": "青鸾殇"
+    },
+    {
+      "alias": "音鳥心愛",
+      "canonical": "音鳥心愛"
+    },
+    {
+      "alias": "領空侵犯",
+      "canonical": "領空侵犯 (かつよし)"
+    },
+    {
+      "alias": "領空侵犯 (かつよし)",
+      "canonical": "領空侵犯 (かつよし)"
+    },
+    {
+      "alias": "風☆雅",
+      "canonical": "風☆雅"
+    },
+    {
+      "alias": "風船クラブ",
+      "canonical": "風船クラブ"
+    },
+    {
+      "alias": "飛野俊之",
+      "canonical": "飛野俊之"
+    },
+    {
+      "alias": "駄菓子",
+      "canonical": "駄菓子"
+    },
+    {
+      "alias": "高橋こばと",
+      "canonical": "高橋こばと"
+    },
+    {
+      "alias": "高津",
+      "canonical": "高津 (高津ケイタ)"
+    },
+    {
+      "alias": "高津 (高津ケイタ)",
+      "canonical": "高津 (高津ケイタ)"
+    },
+    {
+      "alias": "鬼島大車輪",
+      "canonical": "鬼島大車輪"
+    },
+    {
+      "alias": "鬼畜工房",
+      "canonical": "鬼畜工房"
+    },
+    {
+      "alias": "鬼窪浩久",
+      "canonical": "鬼窪浩久"
+    },
+    {
+      "alias": "魚山ケイジ",
+      "canonical": "魚山ケイジ"
+    },
+    {
+      "alias": "鳥居座",
+      "canonical": "鳥居座 (鳥居ヨシツナ)"
+    },
+    {
+      "alias": "鳥居座 (鳥居ヨシツナ)",
+      "canonical": "鳥居座 (鳥居ヨシツナ)"
+    },
+    {
+      "alias": "麻婆ナス",
+      "canonical": "麻婆ナス"
+    },
+    {
+      "alias": "黒ごま製造工場",
+      "canonical": "黒ごま製造工場 (ごまゴリラ)"
+    },
+    {
+      "alias": "黒ごま製造工場 (ごまゴリラ)",
+      "canonical": "黒ごま製造工場 (ごまゴリラ)"
+    },
+    {
+      "alias": "黒井きんぎょ",
+      "canonical": "黒井きんぎょ"
+    },
+    {
+      "alias": "黒岩瑪瑙",
+      "canonical": "黒岩瑪瑙"
+    },
+    {
+      "alias": "黒谷田",
+      "canonical": "黒谷田"
+    }
+  ],
+  "ambiguities": [
+    {
+      "base": "うらのひきだし",
+      "aliases": [
+        "うらの",
+        "ニジィー"
+      ],
+      "options": [
+        {
+          "label": "只用主名",
+          "value": "うらのひきだし"
+        },
+        {
+          "label": "合并成一个",
+          "value": "うらのひきだし (うらの、ニジィー)"
+        },
+        {
+          "label": "选：うらのひきだし (うらの)",
+          "value": "うらのひきだし (うらの)"
+        },
+        {
+          "label": "选：うらのひきだし (ニジィー)",
+          "value": "うらのひきだし (ニジィー)"
+        }
+      ],
+      "resolved": "うらのひきだし (うらの、ニジィー)"
+    },
+    {
+      "base": "みっつまん",
+      "aliases": [
+        "KANIKORO",
+        "こみちぽた"
+      ],
+      "options": [
+        {
+          "label": "只用主名",
+          "value": "みっつまん"
+        },
+        {
+          "label": "合并成一个",
+          "value": "みっつまん (KANIKORO、こみちぽた)"
+        },
+        {
+          "label": "选：みっつまん (KANIKORO)",
+          "value": "みっつまん (KANIKORO)"
+        },
+        {
+          "label": "选：みっつまん (こみちぽた)",
+          "value": "みっつまん (こみちぽた)"
+        }
+      ],
+      "resolved": "みっつまん (KANIKORO、こみちぽた)"
+    },
+    {
+      "base": "三崎",
+      "aliases": [
+        "gonza",
+        "じょろり",
+        "悪天候"
+      ],
+      "options": [
+        {
+          "label": "只用主名",
+          "value": "三崎"
+        },
+        {
+          "label": "合并成一个",
+          "value": "三崎 (gonza、じょろり、悪天候)"
+        },
+        {
+          "label": "选：三崎 (gonza)",
+          "value": "三崎 (gonza)"
+        },
+        {
+          "label": "选：三崎 (じょろり)",
+          "value": "三崎 (じょろり)"
+        },
+        {
+          "label": "选：三崎 (悪天候)",
+          "value": "三崎 (悪天候)"
+        }
+      ],
+      "resolved": "三崎 (gonza、じょろり、悪天候)"
+    },
+    {
+      "base": "年上おねーさん天国",
+      "aliases": [
+        "星坂網",
+        "杉友カヅヒロ"
+      ],
+      "options": [
+        {
+          "label": "只用主名",
+          "value": "年上おねーさん天国"
+        },
+        {
+          "label": "合并成一个",
+          "value": "年上おねーさん天国 (星坂網、杉友カヅヒロ)"
+        },
+        {
+          "label": "选：年上おねーさん天国 (星坂網)",
+          "value": "年上おねーさん天国 (星坂網)"
+        },
+        {
+          "label": "选：年上おねーさん天国 (杉友カヅヒロ)",
+          "value": "年上おねーさん天国 (杉友カヅヒロ)"
+        }
+      ],
+      "resolved": "年上おねーさん天国 (星坂網、杉友カヅヒロ)"
+    }
+  ]
+}

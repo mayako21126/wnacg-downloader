@@ -2,6 +2,7 @@ import { defineComponent } from 'vue'
 import AppContent from './AppContent.tsx'
 import {
   NConfigProvider,
+  NDialogProvider,
   NModalProvider,
   NNotificationProvider,
   NMessageProvider,
@@ -40,13 +41,15 @@ export default defineComponent({
 
     return () => (
       <NConfigProvider theme-overrides={themeOverrides}>
-        <NModalProvider>
-          <NNotificationProvider placement="bottom-right" max={3}>
-            <NMessageProvider>
-              <AppContent />
-            </NMessageProvider>
-          </NNotificationProvider>
-        </NModalProvider>
+        <NDialogProvider>
+          <NModalProvider>
+            <NNotificationProvider placement="bottom-right" max={3}>
+              <NMessageProvider>
+                <AppContent />
+              </NMessageProvider>
+            </NNotificationProvider>
+          </NModalProvider>
+        </NDialogProvider>
       </NConfigProvider>
     )
   },

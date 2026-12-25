@@ -1,11 +1,16 @@
 mod commands;
 mod config;
+mod db_sync;
 mod download_manager;
 mod errors;
 mod events;
 mod export;
 mod extensions;
+mod library_move;
+mod library_tags;
 mod logger;
+mod organizer;
+mod tag_match;
 mod types;
 mod utils;
 mod wnacg_client;
@@ -21,7 +26,20 @@ use parking_lot::RwLock;
 use tauri::{Manager, Wry};
 use wnacg_client::WnacgClient;
 
-use crate::{commands::*, events::DownloadShelfEvent};
+use crate::{
+    commands::*,
+    db_sync::{apply_db_sync, backup_db, preview_db_sync},
+    events::DownloadShelfEvent,
+    library_move::{
+        apply_metadata_tag_fix, execute_library_move, preview_library_move,
+        preview_metadata_tag_fix,
+    },
+    library_tags::{apply_library_tags, preview_library_tags},
+    organizer::{
+        execute_merge_library, execute_organize, get_author_map, preview_merge_library,
+        preview_organize, resolve_author_ambiguity, scan_author_map,
+    },
+};
 
 fn generate_context() -> tauri::Context<Wry> {
     tauri::generate_context!()
@@ -39,6 +57,24 @@ pub fn run() {
             search_by_keyword,
             search_by_tag,
             get_comic,
+            get_collection,
+            resolve_comic_ids,
+            get_author_map,
+            scan_author_map,
+            resolve_author_ambiguity,
+            preview_organize,
+            preview_merge_library,
+            execute_merge_library,
+            execute_organize,
+            preview_db_sync,
+            apply_db_sync,
+            backup_db,
+            preview_library_move,
+            execute_library_move,
+            preview_metadata_tag_fix,
+            apply_metadata_tag_fix,
+            preview_library_tags,
+            apply_library_tags,
             get_shelf,
             download_shelf,
             create_download_task,
@@ -90,8 +126,9 @@ pub fn run() {
                 app_data_dir.display()
             ))?;
 
-            let config = RwLock::new(Config::new(app.handle())?);
-            app.manage(config);
+            let config = Config::new(app.handle())?;
+            let open_devtools = config.open_devtools;
+            app.manage(RwLock::new(config));
 
             let wnacg_client = WnacgClient::new(app.handle().clone());
             app.manage(wnacg_client);
@@ -100,6 +137,13 @@ pub fn run() {
             app.manage(download_manager);
 
             logger::init(app.handle())?;
+
+            // 按配置决定是否打开 WebView 调试面板（需 devtools feature，默认关闭）
+            if open_devtools {
+                if let Some(window) = app.get_webview_window("main") {
+                    window.open_devtools();
+                }
+            }
 
             Ok(())
         })

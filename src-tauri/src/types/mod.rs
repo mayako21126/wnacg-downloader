@@ -1,3 +1,4 @@
+mod collection;
 mod comic;
 mod comic_info;
 mod download_format;
@@ -8,6 +9,7 @@ mod search_result;
 mod tag;
 mod user_profile;
 
+pub use collection::*;
 pub use comic::*;
 pub use comic_info::*;
 pub use download_format::*;

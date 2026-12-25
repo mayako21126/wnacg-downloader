@@ -6,6 +6,7 @@ import ComicCard from '../components/ComicCard.tsx'
 import { PhArrowRight, PhMagnifyingGlass } from '@phosphor-icons/vue'
 import FloatLabelInput from '../components/FloatLabelInput.tsx'
 import { extractComicId } from '../utils.ts'
+import { openComicDetail } from '../collection.ts'
 
 export default defineComponent({
   name: 'SearchPane',
@@ -85,14 +86,8 @@ export default defineComponent({
         return
       }
 
-      const result = await commands.getComic(comicId)
-      if (result.status === 'error') {
-        console.error(result.error)
-        return
-      }
-
-      store.pickedComic = result.data
-      store.currentTabName = 'comic'
+      // 与点击卡片一致：只打开详情，合集展示章节列表，绝不直接下载
+      await openComicDetail(comicId, store, (text) => message.error(text))
     }
 
     const render = () => (

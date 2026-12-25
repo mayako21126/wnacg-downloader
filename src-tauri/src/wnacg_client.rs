@@ -1,4 +1,4 @@
-use std::{sync::Arc, time::Duration};
+use std::{collections::HashSet, sync::Arc, time::Duration};
 
 use anyhow::{anyhow, Context};
 use bytes::Bytes;
@@ -14,7 +14,7 @@ use tauri::AppHandle;
 use crate::{
     config::ProxyMode,
     extensions::{AnyhowErrorToStringChain, AppHandleExt},
-    types::{Comic, GetShelfResult, ImgList, SearchResult, UserProfile},
+    types::{Collection, Comic, GetShelfResult, ImgList, SearchResult, UserProfile},
 };
 
 #[derive(Default, Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -213,6 +213,40 @@ impl WnacgClient {
         Ok(img_list)
     }
 
+    /// 请求 `photos-index-aid-{id}.html` 的正文，合集判断与详情展示共用同一份页面。
+    async fn get_index_html(&self, id: i64) -> anyhow::Result<String> {
+        let api_domain = self.get_api_domain();
+        let url = format!("https://{api_domain}/photos-index-aid-{id}.html");
+        let request = self
+            .api_client
+            .read()
+            .get(url)
+            .header("referer", format!("https://{api_domain}/"));
+        let http_resp = request.send().await?;
+        let status = http_resp.status();
+        let body = http_resp.text().await?;
+        if status != StatusCode::OK {
+            return Err(anyhow!("预料之外的状态码({status}): {body}"));
+        }
+        Ok(body)
+    }
+
+    /// 如果它是合集页，返回列表中所有子漫画的aid。
+    /// 合集列表项形如 `photos-slide-aid-334843-sid-405151.html`，
+    /// 其中 `aid` 是子漫画id，`sid` 是合集id。普通漫画页返回空Vec。
+    pub async fn get_collection_comic_ids(&self, id: i64) -> anyhow::Result<Vec<i64>> {
+        let body = self.get_index_html(id).await?;
+        Ok(extract_collection_comic_ids(&body, id))
+    }
+
+    /// 获取合集详情（标题、封面、章节列表）；普通漫画页返回 None。
+    /// 是否合集的判定与 `get_collection_comic_ids` 用的是同一个扫描函数。
+    pub async fn get_collection(&self, id: i64) -> anyhow::Result<Option<Collection>> {
+        let body = self.get_index_html(id).await?;
+        let ids = extract_collection_comic_ids(&body, id);
+        Collection::from_html(&body, id, &ids)
+    }
+
     pub async fn get_comic(&self, id: i64) -> anyhow::Result<Comic> {
         let api_domain = self.get_api_domain();
         let request = self
@@ -304,6 +338,30 @@ impl WnacgClient {
     fn get_api_domain(&self) -> String {
         self.app.get_config().read().get_api_domain()
     }
+}
+
+/// 从合集页html中提取所有 `photos-slide-aid-{aid}-sid-{sid}.html` 里的aid
+fn extract_collection_comic_ids(html: &str, collection_id: i64) -> Vec<i64> {
+    const MARKER: &str = "photos-slide-aid-";
+    let mut ids = Vec::new();
+    let mut seen = HashSet::new();
+    let mut rest = html;
+    while let Some(pos) = rest.find(MARKER) {
+        rest = &rest[pos + MARKER.len()..];
+        let digits_len = rest.bytes().take_while(|b| b.is_ascii_digit()).count();
+        if digits_len == 0 {
+            continue;
+        }
+        let Ok(aid) = rest[..digits_len].parse::<i64>() else {
+            continue;
+        };
+        // 后面必须紧跟`-sid-`，才是合集列表里的作品链接
+        let after = &rest[digits_len..];
+        if aid != collection_id && after.starts_with("-sid-") && seen.insert(aid) {
+            ids.push(aid);
+        }
+    }
+    ids
 }
 
 fn create_api_client(app: &AppHandle) -> ClientWithMiddleware {

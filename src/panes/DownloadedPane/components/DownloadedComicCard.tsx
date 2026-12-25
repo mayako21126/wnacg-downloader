@@ -28,8 +28,7 @@ export default defineComponent({
     })
 
     async function pickComic() {
-      store.pickedComic = props.comic
-      store.currentTabName = 'comic'
+      store.showComic(props.comic)
     }
 
     async function exportCbz() {

@@ -27,6 +27,7 @@ use tokio::{
 use crate::{
     events::{DownloadSleepingEvent, DownloadSpeedEvent, DownloadTaskEvent},
     extensions::{AnyhowErrorToStringChain, AppHandleExt},
+    tag_match::{self, TAG_FILE},
     types::Comic,
 };
 
@@ -498,6 +499,21 @@ impl DownloadTask {
             "`{comic_title}`的元数据保存失败，写入文件`{}`失败",
             metadata_path.display()
         ))?;
+
+        // 下载时就把中文标签匹配成 ehem 标签文件，写到漫画根目录，
+        // 这样移动到漫画库入库时可直接读取，不必再现场转换。
+        let chinese_tags: Vec<String> = comic
+            .tags
+            .iter()
+            .map(|t| t.name.clone())
+            .collect();
+        let author = tag_match::extract_author(comic_title);
+        let ehem_tags = tag_match::match_tags(&chinese_tags, author.as_deref());
+        let tag_path = temp_download_dir.join(TAG_FILE);
+        if let Err(err) = std::fs::write(&tag_path, ehem_tags) {
+            // 标签文件生成失败不应阻断下载，仅记录日志
+            tracing::warn!(comic_title, message = %err, "生成 ehem 标签文件失败");
+        }
 
         Ok(())
     }

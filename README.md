@@ -1,102 +1,32 @@
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/0e266cd6-10db-4470-96ce-68d548363ae4" style="align-self: center"/>
-</p>
+# wnacg-downloader（含书架脚本）
 
-# 📚 绅士漫画下载器
-
-一个用于 wnacg.com 绅士漫画 的多线程下载器，带图形界面，带收藏夹，下载速度飞快。图形界面基于[Tauri](https://v2.tauri.app/start/)
-
-🔽 在[Release页面](https://github.com/lanyeeee/wnacg-downloader/releases)可以直接下载
-
-**如果本项目对你有帮助，欢迎点个 Star⭐ 支持！你的支持是我持续更新维护的动力🙏**
-
-# 🖥️ 图形界面
-![](https://github.com/user-attachments/assets/5745a2e7-67e9-4c0d-a776-498a8094a4e9)
+> 本地盘点说明 · 生成于 2026-12-11 · 分类：**自研主力**
 
 
+## 简介
 
+绅士漫画「下载 → 本地整理 → 入库 ehem 漫画库 → 标签同步」一条龙（基于开源 lanyeeee/wnacg-downloader，fork 到 mayako21126）。站端：userscript/wnacg-last-shelf.user.js 详情页一键加入「上次」书架、书架管理页一键重建分类（删→建同名→自动同步新 ID、无确认）、自动记忆上次书架、Alt+S 快捷键。下载器：走「我的书架」分页并发拉取、合集页展开多个子作品任务、卡片先看详情。本地定制（大部分已改源码、exe 未重打、真实库未执行）：organizer.rs 按作者一键整理（author_map 729 条、cos 归类）；db_sync.rs 同步 exhentai-manga-manager 双库（database.sqlite + metadata.sqlite）；library_move.rs 入库并生成 webp 封面；tag_match.rs + tag_map 44073 条做 ehem 标签翻译与补写。
 
-# 📖 使用方法
+## 技术栈 / 关键词
 
-#### 🚀 不使用书架
+`Tauri` · `Rust` · `Vue3` · `漫画` · `油猴` · `本地整理` · `标签同步`
 
-1. **不需要登录**，直接使用`漫画搜索`
-2. 直接点击卡片上的`一键下载` 或者 点击封面或标题进入`漫画详情`，里面也有`一键下载`
-3. 下载完成后点击`打开目录`按钮查看结果
+## 本地路径
 
-#### ⭐ 使用书架
+`D:\tool\git\wnacg-download\wnacg-downloader`
 
-1. 点击`账号登录`按钮完成登录
-2. 使用`我的书架`，直接点击卡片上的`一键下载` 或者 点击封面或标题进入`漫画详情`，里面也有`一键下载`
-3. 下载完成后点击`打开目录`按钮查看结果
+## 脚本入口
 
-**顺带一提，你可以在`本地库存`导出为pdf/cbz(zip)**
+| 脚本 | 用途 |
+| --- | --- |
+| `userscript\wnacg-last-shelf.user.js` | 油猴脚本：书架归类 |
 
-📹 下面的视频是完整使用流程，**没有H内容，请放心观看**
+这些脚本的快捷方式索引在 `D:\tool\git\index\脚本索引\wnacg-downloader`（不改动原文件）。
 
-https://github.com/user-attachments/assets/cadbfa53-2f1f-4d55-8d0e-7e253624c09c
+## 在线链接
 
+https://github.com/lanyeeee/wnacg-downloader
 
-# ⚠️ 关于被杀毒软件误判为病毒
+---
 
-对于个人开发的项目来说，这个问题几乎是无解的(~~需要购买数字证书给软件签名，甚至给杀毒软件交保护费~~)  
-我能想到的解决办法只有：
-
-1. 根据下面的**如何构建(build)**，自行编译
-2. 希望你相信我的承诺，我承诺你在[Release页面](https://github.com/lanyeeee/wnacg-downloader/releases)下载到的所有东西都是安全的。切勿轻信他人分享的文件，请**仅**在[Release页面](https://github.com/lanyeeee/wnacg-downloader/releases)下载。任何不是从该页面下载的版本均可能**已被篡改**并**真的包含病毒**(而非误报)，包括但不限于`网盘`、`通过邮箱或社交软件分享`、`issue或discussion里的文件`、`其他fork(仓库)`、`其他网站`
-
-# 🛠️ 如何构建(build)
-
-构建非常简单，一共就3条命令  
-~~前提是你已经安装了Rust、Node、pnpm~~
-
-#### 📋 前提
-
-- [Rust](https://www.rust-lang.org/tools/install)
-- [Node](https://nodejs.org/en)
-- [pnpm](https://pnpm.io/installation)
-
-#### 📝 步骤
-
-#### 1. 克隆本仓库
-
-```
-git clone https://github.com/lanyeeee/wnacg-downloader.git
-```
-
-#### 2.安装依赖
-
-```
-cd wnacg-downloader
-pnpm install
-```
-
-#### 3.构建(build)
-
-```
-pnpm tauri build
-```
-
-# 🤝 提交PR
-
-**PR请提交至`develop`分支**
-
-**如果想新加一个功能，请先开个`issue`或`discussion`讨论一下，避免无效工作**
-
-其他情况的PR欢迎直接提交，比如：
-
-1. 🔧 对原有功能的改进
-2. 🐛 修复BUG
-3. ⚡ 使用更轻量的库实现原有功能
-4. 📝 修订文档
-5. ⬆️ 升级、更新依赖的PR也会被接受
-
-# ⚠️ 免责声明
-
-- 本工具仅作学习、研究、交流使用，使用本工具的用户应自行承担风险
-- 作者不对使用本工具导致的任何损失、法律纠纷或其他后果负责
-- 作者不对用户使用本工具的行为负责，包括但不限于用户违反法律或任何第三方权益的行为
-
-# 💬 其他
-
-任何使用中遇到的问题、任何希望添加的功能，都欢迎提交issue或开discussion交流，我会尽力解决  
+由 `index/catalog_data.py` 生成 · 目录工具见 `index/项目目录.exe`
